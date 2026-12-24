@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F3EEE4" />
+  <title>Laporan Data Storytelling Jawa Barat</title>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#konten">Lewati ke laporan</a>
+
+<header class="masthead" aria-label="Identitas laporan">
+  <div class="masthead__inner">
+    <div class="masthead__meta" aria-hidden="true">
+      <span>Laporan Data Storytelling</span><span class="dot"></span><span>Kelompok 3 </span>
+    </div>
+    <div class="masthead__edition">Edisi 2026 <span>· No. 03</span></div>
+  </div>
+</header>
+
+<nav class="timeline" id="timeline" aria-label="Navigasi babak laporan">
+  <div class="timeline__label">Dalam laporan ini</div>
+  <div class="timeline__body">
+    <div class="timeline__line" aria-hidden="true"></div>
+    <div class="timeline__progress" id="timeline-progress" aria-hidden="true"></div>
+    <div class="timeline__track" id="timeline-track">
+      <button class="tl-item is-active" type="button" data-target="hero" aria-current="step">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <span class="tl-text"><span class="tl-num">01</span><span class="tl-name">Pembuka</span></span>
+      </button>
+      <button class="tl-item" type="button" data-target="data">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <span class="tl-text"><span class="tl-num">02</span><span class="tl-name">Data</span></span>
+      </button>
+      <button class="tl-item" type="button" data-target="konteks">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <span class="tl-text"><span class="tl-num">03</span><span class="tl-name">Konteks</span></span>
+      </button>
+      <button class="tl-item" type="button" data-target="konflik">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <span class="tl-text"><span class="tl-num">04</span><span class="tl-name">Konflik</span></span>
+      </button>
+      <button class="tl-item" type="button" data-target="klimaks">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <span class="tl-text"><span class="tl-num">05</span><span class="tl-name">Klimaks</span></span>
+      </button>
+      <button class="tl-item" type="button" data-target="resolusi">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <span class="tl-text"><span class="tl-num">06</span><span class="tl-name">Resolusi</span></span>
+      </button>
+      <button class="tl-item" type="button" data-target="anggota">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <span class="tl-text"><span class="tl-num">07</span><span class="tl-name">Anggota</span></span>
+      </button>
+    </div>
+  </div>
+  <div class="timeline__foot" aria-hidden="true"><span id="timeline-current">01</span><span>/ 07</span></div>
+</nav>
+
+<main id="konten" class="site-main">
+  <section id="hero" class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+
+      <p class="hero__kicker">Pemetaan Kesenjangan Akses Layanan Kesehatan di Jawa Barat</p>
+      <h1 class="hero__title" id="hero-title">
+        <span class="hero__line"><span class="hero__line-inner">Dokter</span></span>
+        <span class="hero__line hero__line--indent"><span class="hero__line-inner">bertambah.</span></span>
+        <span class="hero__line"><span class="hero__line-inner"><span class="hero__num">1.123 desa</span></span></span>
+        <span class="hero__line hero__line--last"><span class="hero__line-inner">tetap tanpa<br class="hero__br"> <em>dokter.</em></span></span>
+      </h1>
+
+      <div class="hero__deck">
+        <p class="hero__lead">
+          Laporan interaktif berbasis <strong>Data Storytelling</strong> yang menyatukan 10 dataset terbuka Jawa Barat
+          untuk menjawab satu pertanyaan kritis: <em>mengapa ribuan desa masih kekurangan layanan dokter meski total tenaga kesehatan terus bertambah?</em>
+        </p>
+        <aside class="hero__aside" aria-label="Ringkasan laporan">
+          <div class="hero__facts" aria-label="Ringkasan cakupan">
+            <span>10 dataset</span><span>5 penulis</span><span>7 section</span>
+          </div>
+          <a class="cue" href="#data">
+            <span class="cue__ring" aria-hidden="true">
+              <svg class="cue__arrow" viewBox="0 0 16 16" fill="none"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+            </span>
+            <span>Scroll ke bawah</span>
+          </a>
+        </aside>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="kpi" role="list" aria-label="Angka kunci laporan">
+        <div class="kpi__item kpi__item--accent" role="listitem">
+          <div class="kpi__top"><span>01</span><span>Desa tanpa dokter</span></div>
+          <div class="kpi__value"><span data-count="1123" data-decimals="0">1.123</span><span class="kpi__unit">desa</span></div>
+          <p class="kpi__label">Masih tanpa layanan dokter pada 2026 (21,1% dari 5.311 desa di 19 Kab.)</p>
+        </div>
+        <div class="kpi__item" role="listitem">
+          <div class="kpi__top"><span>02</span><span>Berkas data</span></div>
+          <div class="kpi__value"><span data-count="10" data-decimals="0">10</span><span class="kpi__unit">dataset</span></div>
+          <p class="kpi__label">Dataset tervalidasi &amp; dibersihkan (level Provinsi, Kab/Kota, Kecamatan)</p>
+        </div>
+        <div class="kpi__item" role="listitem">
+          <div class="kpi__top"><span>03</span><span>Pertumbuhan dokter</span></div>
+          <div class="kpi__value"><span class="kpi__sign">+</span><span data-count="54" data-decimals="1">54,0</span><span class="kpi__sign">%</span></div>
+          <p class="kpi__label">Pertumbuhan dokter Puskesmas Jabar (2.295 di 2020 → 3.534 di 2025)</p>
+        </div>
+        <div class="kpi__item kpi__item--accent" role="listitem">
+          <div class="kpi__top"><span>04</span><span>Rasio ketimpangan</span></div>
+          <div class="kpi__value"><span data-count="6.6" data-decimals="1">6,6</span><span class="kpi__sign">×</span></div>
+          <p class="kpi__label">Rasio ketimpangan dokter Puskesmas: Kab. Bogor (277) vs Tasikmalaya (42)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="data" class="chapter chapter--data" aria-labelledby="data-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <div class="chapter-marker" data-reveal>
+          <span class="chapter-no">02</span><span class="chapter-rule" aria-hidden="true"></span><span>Deskripsi Data</span>
+        </div>
+        <p class="chapter-origin" data-reveal>Inventaris 10 Dataset Bersih &amp; Hasil Pra-pemrosesan</p>
+        <h2 class="chapter-title" id="data-title">
+          <span class="line"><span class="line-inner">Sepuluh dataset.</span></span>
+          <span class="line"><span class="line-inner"><em>Satu pertanyaan.</em></span></span>
+        </h2>
+        <p class="chapter-lede" data-reveal>
+          Seluruh dataset bersumber dari <strong>Open Data Jabar</strong> dan telah melalui pembersihan di notebook masing-masing (<code>*_bersih.xlsx</code>), termasuk penyeragaman inkonsistensi label (<code>ADA</code>/<code>TIDAK ADA</code> di 2025 menjadi <code>TERSEDIA</code>/<code>TIDAK TERSEDIA</code> di 2026).
+        </p>
+      </header>
+
+      <div class="index-layout">
+        <aside class="index-aside" aria-label="Ringkasan inventaris">
+          <div class="index-stat" data-reveal>
+            <div class="index-stat__num"><span data-count="10" data-decimals="0">10</span></div>
+            <p class="index-stat__label">dataset tervalidasi &amp; dibersihkan</p>
+          </div>
+          <div class="index-aside__rule" aria-hidden="true"></div>
+          <p class="index-aside__note">Level Provinsi · Kab/Kota · Kecamatan<br />Rentang 2016–2026</p>
+        </aside>
+
+        <div class="index-main">
+          <div class="filter-bar" id="dataset-filters" role="group" aria-label="Saring katalog dataset" data-reveal>
+            <button class="tab-btn is-active" type="button" data-cat="all" aria-pressed="true">Semua (10)</button>
+            <button class="tab-btn" type="button" data-cat="desa" aria-pressed="false">Layanan Desa (3)</button>
+            <button class="tab-btn" type="button" data-cat="nakes" aria-pressed="false">Nakes Puskesmas &amp; Kesmas (2)</button>
+            <button class="tab-btn" type="button" data-cat="faskes" aria-pressed="false">Faskes Kab/Kecamatan (5)</button>
+          </div>
+
+          <div class="dataset-table-wrap" data-reveal>
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Nama Dataset</th>
+                  <th scope="col">Cakupan Wilayah</th>
+                  <th scope="col">Tahun</th>
+                  <th scope="col">Baris</th>
+                  <th scope="col">Catatan Pembersihan &amp; Peran</th>
+                </tr>
+              </thead>
+              <tbody id="dataset-tbody"><tr><td data-label="Nama Dataset"><span class="data-row-no">Dataset 01</span><strong>Layanan Dokter di Desa Jabar</strong></td><td data-label="Cakupan Wilayah">19 Kabupaten</td><td data-label="Tahun" class="mono">2025–2026</td><td data-label="Baris" class="mono">76</td><td data-label="Catatan Pembersihan">Label ADA/TIDAK ADA (2025) disamakan dengan TERSEDIA/TIDAK TERSEDIA (2026).</td></tr><tr><td data-label="Nama Dataset"><span class="data-row-no">Dataset 02</span><strong>Layanan Bidan di Desa Jabar</strong></td><td data-label="Cakupan Wilayah">19 Kabupaten</td><td data-label="Tahun" class="mono">2025–2026</td><td data-label="Baris" class="mono">76</td><td data-label="Catatan Pembersihan">Cakupan nyaris penuh (5.300 dari 5.311 desa tersedia pada 2026).</td></tr><tr><td data-label="Nama Dataset"><span class="data-row-no">Dataset 03</span><strong>Layanan Nakes Lainnya di Desa</strong></td><td data-label="Cakupan Wilayah">19 Kabupaten</td><td data-label="Tahun" class="mono">2025–2026</td><td data-label="Baris" class="mono">76</td><td data-label="Catatan Pembersihan">739 desa masih belum memiliki layanan nakes selain dokter &amp; bidan (2026).</td></tr><tr><td data-label="Nama Dataset"><span class="data-row-no">Dataset 04</span><strong>Tenaga Kesehatan Puskesmas Jabar</strong></td><td data-label="Cakupan Wilayah">27 Kab/Kota</td><td data-label="Tahun" class="mono">2020–2025</td><td data-label="Baris" class="mono">1.458</td><td data-label="Catatan Pembersihan">9 kategori profesi (Dokter, Dokter Gigi, Perawat, Bidan, Farmasi, Kesmas, Kesling, Gizi, ATLM).</td></tr><tr><td data-label="Nama Dataset"><span class="data-row-no">Dataset 05</span><strong>Tenaga Kesehatan Masyarakat (Nakesmas)</strong></td><td data-label="Cakupan Wilayah">27 Kab/Kota</td><td data-label="Tahun" class="mono">2016–2025</td><td data-label="Baris" class="mono">270</td><td data-label="Catatan Pembersihan">Tren 10 tahun; tumbuh dari 1.200 (2016) menjadi 3.912 orang (2025).</td></tr><tr><td data-label="Nama Dataset"><span class="data-row-no">Dataset 06</span><strong>Jumlah Faskes Kab. Subang</strong></td><td data-label="Cakupan Wilayah">Kab. Subang</td><td data-label="Tahun" class="mono">2023–2024</td><td data-label="Baris" class="mono">18</td><td data-label="Catatan Pembersihan">Didominasi Posyandu (1.928), Klinik Pratama (122), dan Polindes (111).</td></tr><tr><td data-label="Nama Dataset"><span class="data-row-no">Dataset 07</span><strong>Jumlah Faskes Kab. Sukabumi</strong></td><td data-label="Cakupan Wilayah">Kab. Sukabumi</td><td data-label="Tahun" class="mono">2024</td><td data-label="Baris" class="mono">12</td><td data-label="Catatan Pembersihan">Detail jenis faskes: Apotek (206), Pustu (170), Klinik Pratama (100), RSU (9).</td></tr><tr><td data-label="Nama Dataset"><span class="data-row-no">Dataset 08</span><strong>Faskes Kec. Bandung Wetan</strong></td><td data-label="Cakupan Wilayah">3 Kelurahan</td><td data-label="Tahun" class="mono">2019, 2022–2025</td><td data-label="Baris" class="mono">135</td><td data-label="Catatan Pembersihan">Titik faskes per kelurahan (Citarum 75, Taman Sari 43, Cihapit 17).</td></tr><tr><td data-label="Nama Dataset"><span class="data-row-no">Dataset 09</span><strong>Faskes Kec. Cibeunying Kidul</strong></td><td data-label="Cakupan Wilayah">5 Kelurahan</td><td data-label="Tahun" class="mono">2019–2025</td><td data-label="Baris" class="mono">290</td><td data-label="Catatan Pembersihan">Cikutra (128), Pasirlayung (75), Padasuka (64), Cicadas (20), Sukamaju (3).</td></tr><tr><td data-label="Nama Dataset"><span class="data-row-no">Dataset 10</span><strong>Faskes Kec. Cicendo</strong></td><td data-label="Cakupan Wilayah">6 Kelurahan</td><td data-label="Tahun" class="mono">2019–2025</td><td data-label="Baris" class="mono">203</td><td data-label="Catatan Pembersihan">Pasirkaliki (47), Sukaraja (41), Pamoyanan (33), Pajajaran (31), Husein (28), Arjuna (23).</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <section class="method" aria-labelledby="method-title">
+        <div class="method__intro" data-reveal>
+          <span class="method__eyebrow">Catatan Metode · CRISP-DM</span>
+          <h3 class="method__title" id="method-title">Dari data mentah ke <em>cerita.</em></h3>
+          <p class="method__hint">Enam tahap kerja yang kami lalui — pilih tahap untuk melihat revisi dan luarannya.</p>
+          <div class="crisp-steps" id="crisp-steps" role="tablist" aria-label="Tahap CRISP-DM">
+            <button class="crisp-btn is-active" type="button" role="tab" id="crisp-tab-0" aria-selected="true" aria-controls="crisp-detail" data-crisp="0"><span class="crisp-num">01</span><span class="crisp-title">Business Understanding</span></button>
+            <button class="crisp-btn" type="button" role="tab" id="crisp-tab-1" aria-selected="false" aria-controls="crisp-detail" data-crisp="1" tabindex="-1"><span class="crisp-num">02</span><span class="crisp-title">Data Understanding</span></button>
+            <button class="crisp-btn" type="button" role="tab" id="crisp-tab-2" aria-selected="false" aria-controls="crisp-detail" data-crisp="2" tabindex="-1"><span class="crisp-num">03</span><span class="crisp-title">Data Preparation</span></button>
+            <button class="crisp-btn" type="button" role="tab" id="crisp-tab-3" aria-selected="false" aria-controls="crisp-detail" data-crisp="3" tabindex="-1"><span class="crisp-num">04</span><span class="crisp-title">Exploratory Analysis &amp; Modeling</span></button>
+            <button class="crisp-btn" type="button" role="tab" id="crisp-tab-4" aria-selected="false" aria-controls="crisp-detail" data-crisp="4" tabindex="-1"><span class="crisp-num">05</span><span class="crisp-title">Evaluation</span></button>
+            <button class="crisp-btn" type="button" role="tab" id="crisp-tab-5" aria-selected="false" aria-controls="crisp-detail" data-crisp="5" tabindex="-1"><span class="crisp-num">06</span><span class="crisp-title">Deployment &amp; Data Storytelling</span></button>
+          </div>
+        </div>
+        <div class="method__detail" id="crisp-detail" role="tabpanel" aria-labelledby="crisp-tab-0" tabindex="0" data-reveal>
+          <div class="crisp-detail-head">
+            <h3>01. Business Understanding</h3>
+            <span class="badge">Revisi Ruang Lingkup</span>
+          </div>
+          <p class="crisp-desc">Menetapkan audiens utama (perencana kesehatan daerah &amp; peneliti) serta mendefinisikan &ldquo;kesenjangan akses&rdquo; bukan hanya dari jumlah faskes, melainkan ketimpangan distribusi dokter per desa dan per Puskesmas.</p>
+          <div class="crisp-cols">
+            <div class="crisp-box">
+              <h4>Poin Revisi dari Tugas 2</h4>
+              <ul>
+                <li>Menyesuaikan framing agar relevan untuk pembaca laporan &amp; pengambil kebijakan.</li>
+                <li>Menegaskan batas etis: peta dipakai untuk prioritas telaah, bukan stigma wilayah.</li>
+              </ul>
+            </div>
+            <div class="crisp-box">
+              <h4>Luaran Tahap Ini</h4>
+              <ul>
+                <li>Dokumen definisi masalah &amp; 4 pertanyaan narasi data.</li>
+                <li>Identifikasi audiens utama (Dinkes &amp; Pemerintah Daerah).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="visual-guide" aria-labelledby="visual-guide-title" data-reveal>
+        <div>
+          <span class="eyebrow">Bagian 3 &amp; 4 · Analisis &amp; Data Storytelling</span>
+          <h3 id="visual-guide-title">4 Pilar Narasi: Dari Status Quo ke Akar Masalah</h3>
+        </div>
+        <p>
+          Visualisasi dirancang mengikuti prinsip <strong>Edward Tufte (Data-Ink Ratio)</strong> dan <strong>Hukum Gestalt</strong>: menghilangkan elemen dekoratif berlebih, menggunakan warna abu-abu untuk konteks, serta menyorot sinyal utama dengan warna aksen.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="konteks" class="chapter chapter--konteks" aria-labelledby="konteks-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <div class="chapter-marker" data-reveal>
+          <span class="chapter-no">03</span><span class="chapter-rule" aria-hidden="true"></span><span>Konteks</span>
+        </div>
+        <p class="chapter-origin" data-reveal>Pilar 1 &amp; 2 · Konteks &amp; Konflik</p>
+        <h2 class="chapter-title" id="konteks-title">
+          <span class="line"><span class="line-inner">Layanan bidan merata,</span></span>
+          <span class="line"><span class="line-inner">namun <span class="t-accent">1 dari 5 desa</span></span></span>
+          <span class="line"><span class="line-inner">masih tanpa dokter.</span></span>
+        </h2>
+      </header>
+
+      <div class="konteks-grid">
+        <aside class="konteks-aside" aria-label="Konteks layanan desa" data-reveal>
+          <p class="narrative" id="desa-narrative" aria-live="polite">Pada tahun <strong>2026</strong>, dari <strong>5.311</strong> desa yang tercatat di 19 kabupaten, terdapat <strong>1.123 desa (21,1%)</strong> tanpa layanan dokter. Batang oranye menandai wilayah dengan kesenjangan di atas 30%.</p>
+
+          <div class="aside-figure" aria-live="polite">
+            <div class="aside-figure__row">
+              <span class="aside-figure__num" id="desa-figure">1.123</span>
+              <span class="aside-figure__unit">desa</span>
+            </div>
+            <p class="aside-figure__label" id="desa-figure-label">tanpa layanan dokter · 2026</p>
+          </div>
+
+          <div class="control-group">
+            <span class="control-label" id="label-desa-type">Jenis layanan</span>
+            <div class="controls" role="group" aria-labelledby="label-desa-type">
+              <button class="tab-btn is-active" type="button" data-desa-type="dokter" aria-pressed="true">Dokter</button>
+              <button class="tab-btn" type="button" data-desa-type="bidan" aria-pressed="false">Bidan</button>
+              <button class="tab-btn" type="button" data-desa-type="nakes_lain" aria-pressed="false">Nakes Lainnya</button>
+            </div>
+          </div>
+          <div class="control-group">
+            <span class="control-label" id="label-desa-year">Tahun data</span>
+            <div class="controls" role="group" aria-labelledby="label-desa-year">
+              <button class="tab-btn is-active" type="button" data-desa-year="2026" aria-pressed="true">2026</button>
+              <button class="tab-btn" type="button" data-desa-year="2025" aria-pressed="false">2025</button>
+            </div>
+          </div>
+        </aside>
+
+        <div class="chart-panel">
+          <div class="chart-topline" data-reveal>
+            <div class="legend" aria-label="Legenda warna grafik">
+              <span><i aria-hidden="true"></i>Di atas 30% tanpa layanan</span>
+              <span><i class="gray" aria-hidden="true"></i>Di bawah 30%</span>
+            </div>
+            <span class="chart-unit">% desa · 19 kabupaten</span>
+          </div>
+          <div class="chart-wrap" id="chart-desa" role="img" aria-label="Grafik batang: pada 2026, 1.123 dari 5.311 desa tanpa layanan dokter (21,1%). 19 kabupaten diurutkan dari persentase tertinggi."><svg viewBox="0 0 729 567" width="100%" role="presentation" aria-hidden="true" focusable="false" style="max-width:729px;font-family:var(--font-sans);"><line x1="349.6" y1="16" x2="349.6" y2="545" stroke="#655E54" stroke-width="1.1" stroke-dasharray="4 3"></line><text x="354.6" y="558" font-size="10.8" font-weight="600" fill="#655E54">Rata-rata: 21,1%</text><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Kuningan, 2026: 39,9% (144/361) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Kuningan (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;144&lt;/b&gt; dari 361 desa (39,9%)&lt;br/&gt;Tersedia: 217 desa"><rect x="0" y="24" width="729" height="27" fill="transparent"></rect><text x="150.38" y="41.5" text-anchor="end" font-size="12" font-weight="700" fill="#161411">Kab. Kuningan</text><rect class="bar" x="160.38" y="29.0" width="357.0" height="17" fill="#E2471D"></rect><text x="523.4" y="41.5" font-size="11.4" font-family="var(--font-mono)" font-weight="600" fill="#B3300C" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">39,9% (144/361)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Tasikmalaya, 2026: 35,9% (126/351) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Tasikmalaya (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;126&lt;/b&gt; dari 351 desa (35,9%)&lt;br/&gt;Tersedia: 225 desa"><rect x="0" y="51" width="729" height="27" fill="transparent"></rect><text x="150.38" y="68.5" text-anchor="end" font-size="12" font-weight="700" fill="#161411">Kab. Tasikmalaya</text><rect class="bar" x="160.38" y="56.0" width="321.3" height="17" fill="#E2471D"></rect><text x="487.6" y="68.5" font-size="11.4" font-family="var(--font-mono)" font-weight="600" fill="#B3300C" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">35,9% (126/351)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Garut, 2026: 33,0% (139/421) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Garut (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;139&lt;/b&gt; dari 421 desa (33,0%)&lt;br/&gt;Tersedia: 282 desa"><rect x="0" y="78" width="729" height="27" fill="transparent"></rect><text x="150.38" y="95.5" text-anchor="end" font-size="12" font-weight="700" fill="#161411">Kab. Garut</text><rect class="bar" x="160.38" y="83.0" width="295.3" height="17" fill="#E2471D"></rect><text x="461.7" y="95.5" font-size="11.4" font-family="var(--font-mono)" font-weight="600" fill="#B3300C" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">33,0% (139/421)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Cianjur, 2026: 32,5% (115/354) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Cianjur (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;115&lt;/b&gt; dari 354 desa (32,5%)&lt;br/&gt;Tersedia: 239 desa"><rect x="0" y="105" width="729" height="27" fill="transparent"></rect><text x="150.38" y="122.5" text-anchor="end" font-size="12" font-weight="700" fill="#161411">Kab. Cianjur</text><rect class="bar" x="160.38" y="110.0" width="290.8" height="17" fill="#E2471D"></rect><text x="457.2" y="122.5" font-size="11.4" font-family="var(--font-mono)" font-weight="600" fill="#B3300C" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">32,5% (115/354)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Majalengka, 2026: 25,5% (84/330) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Majalengka (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;84&lt;/b&gt; dari 330 desa (25,5%)&lt;br/&gt;Tersedia: 246 desa"><rect x="0" y="132" width="729" height="27" fill="transparent"></rect><text x="150.38" y="149.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Majalengka</text><rect class="bar" x="160.38" y="137.0" width="228.2" height="17" fill="#CFC6B8"></rect><text x="394.6" y="149.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">25,5% (84/330)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Ciamis, 2026: 24,0% (62/258) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Ciamis (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;62&lt;/b&gt; dari 258 desa (24,0%)&lt;br/&gt;Tersedia: 196 desa"><rect x="0" y="159" width="729" height="27" fill="transparent"></rect><text x="150.38" y="176.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Ciamis</text><rect class="bar" x="160.38" y="164.0" width="214.8" height="17" fill="#CFC6B8"></rect><text x="381.1" y="176.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">24,0% (62/258)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Purwakarta, 2026: 23,5% (43/183) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Purwakarta (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;43&lt;/b&gt; dari 183 desa (23,5%)&lt;br/&gt;Tersedia: 140 desa"><rect x="0" y="186" width="729" height="27" fill="transparent"></rect><text x="150.38" y="203.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Purwakarta</text><rect class="bar" x="160.38" y="191.0" width="210.3" height="17" fill="#CFC6B8"></rect><text x="376.7" y="203.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">23,5% (43/183)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Pangandaran, 2026: 21,5% (20/93) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Pangandaran (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;20&lt;/b&gt; dari 93 desa (21,5%)&lt;br/&gt;Tersedia: 73 desa"><rect x="0" y="213" width="729" height="27" fill="transparent"></rect><text x="150.38" y="230.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Pangandaran</text><rect class="bar" x="160.38" y="218.0" width="192.4" height="17" fill="#CFC6B8"></rect><text x="358.8" y="230.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">21,5% (20/93)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Sukabumi, 2026: 21,3% (81/381) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Sukabumi (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;81&lt;/b&gt; dari 381 desa (21,3%)&lt;br/&gt;Tersedia: 300 desa"><rect x="0" y="240" width="729" height="27" fill="transparent"></rect><text x="150.38" y="257.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Sukabumi</text><rect class="bar" x="160.38" y="245.0" width="190.6" height="17" fill="#CFC6B8"></rect><text x="357.0" y="257.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">21,3% (81/381)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Cirebon, 2026: 17,7% (73/412) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Cirebon (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;73&lt;/b&gt; dari 412 desa (17,7%)&lt;br/&gt;Tersedia: 339 desa"><rect x="0" y="267" width="729" height="27" fill="transparent"></rect><text x="150.38" y="284.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Cirebon</text><rect class="bar" x="160.38" y="272.0" width="158.4" height="17" fill="#CFC6B8"></rect><text x="324.8" y="284.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">17,7% (73/412)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Karawang, 2026: 16,5% (49/297) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Karawang (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;49&lt;/b&gt; dari 297 desa (16,5%)&lt;br/&gt;Tersedia: 248 desa"><rect x="0" y="294" width="729" height="27" fill="transparent"></rect><text x="150.38" y="311.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Karawang</text><rect class="bar" x="160.38" y="299.0" width="147.7" height="17" fill="#CFC6B8"></rect><text x="314.0" y="311.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">16,5% (49/297)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Subang, 2026: 15,5% (38/245) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Subang (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;38&lt;/b&gt; dari 245 desa (15,5%)&lt;br/&gt;Tersedia: 207 desa"><rect x="0" y="321" width="729" height="27" fill="transparent"></rect><text x="150.38" y="338.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Subang</text><rect class="bar" x="160.38" y="326.0" width="138.7" height="17" fill="#CFC6B8"></rect><text x="305.1" y="338.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">15,5% (38/245)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Sumedang, 2026: 12,6% (34/270) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Sumedang (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;34&lt;/b&gt; dari 270 desa (12,6%)&lt;br/&gt;Tersedia: 236 desa"><rect x="0" y="348" width="729" height="27" fill="transparent"></rect><text x="150.38" y="365.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Sumedang</text><rect class="bar" x="160.38" y="353.0" width="112.8" height="17" fill="#CFC6B8"></rect><text x="279.1" y="365.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">12,6% (34/270)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Bandung Barat, 2026: 11,5% (19/165) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Bandung Barat (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;19&lt;/b&gt; dari 165 desa (11,5%)&lt;br/&gt;Tersedia: 146 desa"><rect x="0" y="375" width="729" height="27" fill="transparent"></rect><text x="150.38" y="392.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Bandung Barat</text><rect class="bar" x="160.38" y="380.0" width="102.9" height="17" fill="#CFC6B8"></rect><text x="269.3" y="392.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">11,5% (19/165)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Indramayu, 2026: 11,3% (35/309) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Indramayu (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;35&lt;/b&gt; dari 309 desa (11,3%)&lt;br/&gt;Tersedia: 274 desa"><rect x="0" y="402" width="729" height="27" fill="transparent"></rect><text x="150.38" y="419.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Indramayu</text><rect class="bar" x="160.38" y="407.0" width="101.1" height="17" fill="#CFC6B8"></rect><text x="267.5" y="419.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">11,3% (35/309)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Bandung, 2026: 8,9% (24/270) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Bandung (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;24&lt;/b&gt; dari 270 desa (8,9%)&lt;br/&gt;Tersedia: 246 desa"><rect x="0" y="429" width="729" height="27" fill="transparent"></rect><text x="150.38" y="446.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Bandung</text><rect class="bar" x="160.38" y="434.0" width="79.6" height="17" fill="#CFC6B8"></rect><text x="246.0" y="446.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">8,9% (24/270)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Bekasi, 2026: 7,8% (14/179) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Bekasi (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;14&lt;/b&gt; dari 179 desa (7,8%)&lt;br/&gt;Tersedia: 165 desa"><rect x="0" y="456" width="729" height="27" fill="transparent"></rect><text x="150.38" y="473.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Bekasi</text><rect class="bar" x="160.38" y="461.0" width="69.8" height="17" fill="#CFC6B8"></rect><text x="236.2" y="473.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">7,8% (14/179)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kab. Bogor, 2026: 5,5% (23/416) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kab. Bogor (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;23&lt;/b&gt; dari 416 desa (5,5%)&lt;br/&gt;Tersedia: 393 desa"><rect x="0" y="483" width="729" height="27" fill="transparent"></rect><text x="150.38" y="500.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kab. Bogor</text><rect class="bar" x="160.38" y="488.0" width="49.2" height="17" fill="#CFC6B8"></rect><text x="215.6" y="500.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">5,5% (23/416)</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Kota Banjar, 2026: 0,0% (0/16) desa tanpa layanan dokter" data-tip="&lt;strong&gt;Kota Banjar (2026)&lt;/strong&gt;&lt;br/&gt;Tanpa layanan dokter: &lt;b&gt;0&lt;/b&gt; dari 16 desa (0,0%)&lt;br/&gt;Tersedia: 16 desa"><rect x="0" y="510" width="729" height="27" fill="transparent"></rect><text x="150.38" y="527.5" text-anchor="end" font-size="12" font-weight="500" fill="#2C2823">Kota Banjar</text><rect class="bar" x="160.38" y="515.0" width="2.0" height="17" fill="#CFC6B8"></rect><text x="168.4" y="527.5" font-size="11.4" font-family="var(--font-mono)" font-weight="400" fill="#655E54" paint-order="stroke" stroke="#FAF7F0" stroke-width="5" stroke-linejoin="round">0,0% (0/16)</text></g></svg></div>
+          <div class="chart-note" data-reveal>
+            <span>Sumber: Dataset Layanan Kesehatan Tingkat Desa Jabar (19 Kabupaten). Arahkan kursor ke batang untuk detail jumlah desa.</span>
+            <span class="mono" id="desa-summary-stat">Total Tanpa Layanan: 1.123 / 5.311 desa (21,1%)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="konflik" class="chapter chapter--dark chapter--konflik" aria-labelledby="konflik-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <div class="chapter-marker" data-reveal>
+          <span class="chapter-no">04</span><span class="chapter-rule" aria-hidden="true"></span><span>Konflik</span>
+        </div>
+        <p class="chapter-origin" data-reveal>Pilar 2 · Dinamika Tenaga Kesehatan</p>
+        <h2 class="chapter-title" id="konflik-title">
+          <span class="line"><span class="line-inner">Jumlah dokter</span></span>
+          <span class="line"><span class="line-inner">tumbuh <span class="t-accent">54%,</span></span></span>
+          <span class="line"><span class="line-inner">tetap kalah jauh</span></span>
+          <span class="line"><span class="line-inner">dari <em>bidan &amp; perawat.</em></span></span>
+        </h2>
+      </header>
+
+      <div class="konflik-top">
+        <p class="narrative trend-narrative" id="trend-narrative" aria-live="polite">Antara 2020–2025, jumlah dokter Puskesmas tumbuh dari <strong>2.295</strong> menjadi <strong>3.534 orang (+54,0%)</strong>. Namun jumlah ini tetap jauh di bawah <strong>Bidan (17.307)</strong> dan <strong>Perawat (11.411)</strong>.</p>
+        <div class="controls" role="group" aria-label="Pilih seri tren tenaga kesehatan" data-reveal>
+          <button class="tab-btn is-active" type="button" data-trend-mode="pkm" aria-pressed="true">Nakes Puskesmas (2020–2025)</button>
+          <button class="tab-btn" type="button" data-trend-mode="nakesmas" aria-pressed="false">Nakes Masyarakat (2016–2025)</button>
+        </div>
+      </div>
+
+      <div class="chart-wrap" id="chart-trend" role="img" aria-label="Grafik garis tren tenaga kesehatan Puskesmas 2020–2025: Bidan 17.307, Perawat 11.411, Dokter Umum 3.534, dan enam kategori lain antara 1.114 hingga 2.047 orang pada 2025."><svg viewBox="0 0 1111 430" width="100%" role="presentation" aria-hidden="true" focusable="false" style="max-width:1111px;font-family:var(--font-sans);"><line x1="64" y1="388.0" x2="933" y2="388.0" stroke="rgba(243,238,228,.12)" stroke-dasharray="3 4"></line><text x="55" y="392.0" text-anchor="end" font-size="11" fill="#B8AFA2" font-family="var(--font-mono)">0</text><line x1="64" y1="295.2" x2="933" y2="295.2" stroke="rgba(243,238,228,.12)" stroke-dasharray="3 4"></line><text x="55" y="299.2" text-anchor="end" font-size="11" fill="#B8AFA2" font-family="var(--font-mono)">5.000</text><line x1="64" y1="202.4" x2="933" y2="202.4" stroke="rgba(243,238,228,.12)" stroke-dasharray="3 4"></line><text x="55" y="206.4" text-anchor="end" font-size="11" fill="#B8AFA2" font-family="var(--font-mono)">10.000</text><line x1="64" y1="109.5" x2="933" y2="109.5" stroke="rgba(243,238,228,.12)" stroke-dasharray="3 4"></line><text x="55" y="113.5" text-anchor="end" font-size="11" fill="#B8AFA2" font-family="var(--font-mono)">15.000</text><polyline class="line-series" fill="none" stroke="rgba(243,238,228,.17)" stroke-width="1.2" points="64.0,372.6 237.8,365.5 411.6,365.3 585.4,362.0 759.2,359.4 933.0,352.5"></polyline><polyline class="line-series" fill="none" stroke="rgba(243,238,228,.17)" stroke-width="1.2" points="64.0,371.7 237.8,369.8 411.6,370.4 585.4,369.7 759.2,368.0 933.0,365.9"></polyline><polyline class="line-series" fill="none" stroke="rgba(243,238,228,.17)" stroke-width="1.2" points="64.0,344.6 237.8,353.8 411.6,348.4 585.4,349.4 759.2,345.1 933.0,345.8"></polyline><polyline class="line-series" fill="none" stroke="rgba(243,238,228,.17)" stroke-width="1.2" points="64.0,369.7 237.8,367.0 411.6,364.4 585.4,366.0 759.2,365.0 933.0,365.6"></polyline><polyline class="line-series" fill="none" stroke="rgba(243,238,228,.17)" stroke-width="1.2" points="64.0,368.6 237.8,368.0 411.6,366.4 585.4,367.5 759.2,366.7 933.0,367.3"></polyline><polyline class="line-series" fill="none" stroke="rgba(243,238,228,.17)" stroke-width="1.2" points="64.0,365.5 237.8,358.1 411.6,354.9 585.4,354.8 759.2,350.4 933.0,350.0"></polyline><polyline class="line-series" fill="none" stroke="#F3EEE4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" points="64.0,126.9 237.8,73.3 411.6,66.2 585.4,76.6 759.2,57.3 933.0,66.7"></polyline><circle class="line-dot tip-target" cx="64.0" cy="126.9" r="4.6" fill="#F3EEE4" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Bidan 2020: 14.067 orang" data-tip="&lt;strong&gt;Bidan (2020)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;14.067&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="237.8" cy="73.3" r="4.6" fill="#F3EEE4" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Bidan 2021: 16.953 orang" data-tip="&lt;strong&gt;Bidan (2021)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;16.953&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="411.6" cy="66.2" r="4.6" fill="#F3EEE4" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Bidan 2022: 17.334 orang" data-tip="&lt;strong&gt;Bidan (2022)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;17.334&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="585.4" cy="76.6" r="4.6" fill="#F3EEE4" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Bidan 2023: 16.774 orang" data-tip="&lt;strong&gt;Bidan (2023)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;16.774&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="759.2" cy="57.3" r="4.6" fill="#F3EEE4" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Bidan 2024: 17.814 orang" data-tip="&lt;strong&gt;Bidan (2024)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;17.814&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="933.0" cy="66.7" r="4.6" fill="#F3EEE4" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Bidan 2025: 17.307 orang" data-tip="&lt;strong&gt;Bidan (2025)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;17.307&lt;/b&gt; orang"></circle><text x="943.0" y="70.7" font-size="11.8" font-weight="700" fill="#F3EEE4">Bidan: 17.307</text><polyline class="line-series" fill="none" stroke="#A79E91" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" points="64.0,219.8 237.8,164.0 411.6,172.6 585.4,183.2 759.2,171.1 933.0,176.2"></polyline><circle class="line-dot tip-target" cx="64.0" cy="219.8" r="4.6" fill="#A79E91" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Perawat 2020: 9.059 orang" data-tip="&lt;strong&gt;Perawat (2020)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;9.059&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="237.8" cy="164.0" r="4.6" fill="#A79E91" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Perawat 2021: 12.066 orang" data-tip="&lt;strong&gt;Perawat (2021)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;12.066&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="411.6" cy="172.6" r="4.6" fill="#A79E91" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Perawat 2022: 11.605 orang" data-tip="&lt;strong&gt;Perawat (2022)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;11.605&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="585.4" cy="183.2" r="4.6" fill="#A79E91" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Perawat 2023: 11.032 orang" data-tip="&lt;strong&gt;Perawat (2023)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;11.032&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="759.2" cy="171.1" r="4.6" fill="#A79E91" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Perawat 2024: 11.683 orang" data-tip="&lt;strong&gt;Perawat (2024)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;11.683&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="933.0" cy="176.2" r="4.6" fill="#A79E91" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Perawat 2025: 11.411 orang" data-tip="&lt;strong&gt;Perawat (2025)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;11.411&lt;/b&gt; orang"></circle><text x="943.0" y="180.2" font-size="11.8" font-weight="700" fill="#A79E91">Perawat: 11.411</text><polyline class="line-series" fill="none" stroke="#FF7045" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" points="64.0,345.4 237.8,334.1 411.6,333.5 585.4,333.8 759.2,328.5 933.0,322.4"></polyline><circle class="line-dot tip-target" cx="64.0" cy="345.4" r="4.6" fill="#FF7045" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Dokter Umum 2020: 2.295 orang" data-tip="&lt;strong&gt;Dokter Umum (2020)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;2.295&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="237.8" cy="334.1" r="4.6" fill="#FF7045" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Dokter Umum 2021: 2.903 orang" data-tip="&lt;strong&gt;Dokter Umum (2021)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;2.903&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="411.6" cy="333.5" r="4.6" fill="#FF7045" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Dokter Umum 2022: 2.938 orang" data-tip="&lt;strong&gt;Dokter Umum (2022)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;2.938&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="585.4" cy="333.8" r="4.6" fill="#FF7045" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Dokter Umum 2023: 2.922 orang" data-tip="&lt;strong&gt;Dokter Umum (2023)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;2.922&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="759.2" cy="328.5" r="4.6" fill="#FF7045" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Dokter Umum 2024: 3.203 orang" data-tip="&lt;strong&gt;Dokter Umum (2024)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;3.203&lt;/b&gt; orang"></circle><circle class="line-dot tip-target" cx="933.0" cy="322.4" r="4.6" fill="#FF7045" stroke="#14120F" stroke-width="1.8" tabindex="0" role="img" aria-label="Dokter Umum 2025: 3.534 orang" data-tip="&lt;strong&gt;Dokter Umum (2025)&lt;/strong&gt;&lt;br/&gt;Total se-Jabar: &lt;b&gt;3.534&lt;/b&gt; orang"></circle><text x="943.0" y="326.4" font-size="11.8" font-weight="700" fill="#FF7045">Dokter Umum: 3.534</text><text x="943.0" y="364.2" font-size="10.5" fill="#B8AFA2">6 kategori lain (1.114–2.047)</text><text x="64.0" y="420" text-anchor="middle" font-size="12" fill="#F3EEE4" font-weight="600">2020</text><text x="237.8" y="420" text-anchor="middle" font-size="12" fill="#F3EEE4" font-weight="600">2021</text><text x="411.6" y="420" text-anchor="middle" font-size="12" fill="#F3EEE4" font-weight="600">2022</text><text x="585.4" y="420" text-anchor="middle" font-size="12" fill="#F3EEE4" font-weight="600">2023</text><text x="759.2" y="420" text-anchor="middle" font-size="12" fill="#F3EEE4" font-weight="600">2024</text><text x="933.0" y="420" text-anchor="middle" font-size="12" fill="#F3EEE4" font-weight="600">2025</text></svg></div>
+      <div class="chart-note chart-note--dark" data-reveal>
+        <span>Sumber: Dataset Nakes Puskesmas (27 Kab/Kota) &amp; Nakesmas Jabar. Arahkan kursor ke titik tahun untuk melihat rincian.</span>
+        <span class="mono">Prinsip Tufte: Direct labeling tanpa kotak legenda terpisah</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="klimaks" class="chapter chapter--klimaks" aria-labelledby="klimaks-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <div class="chapter-marker" data-reveal>
+          <span class="chapter-no">05</span><span class="chapter-rule" aria-hidden="true"></span><span>Klimaks</span>
+        </div>
+        <p class="chapter-origin" data-reveal>Pilar 3 · Klimaks (Aha! Moment)</p>
+        <h2 class="chapter-title" id="klimaks-title">
+          <span class="line"><span class="line-inner">Paradoks</span></span>
+          <span class="line"><span class="line-inner">Tasikmalaya &amp; Garut:</span></span>
+          <span class="line"><span class="line-inner"><span class="t-accent">nakes melimpah,</span></span></span>
+          <span class="line"><span class="line-inner"><em>dokter langka.</em></span></span>
+        </h2>
+      </header>
+
+      <div class="paradox" data-reveal>
+        <div class="paradox__figure">
+          <div class="paradox__stat">
+            <span class="paradox__num" data-count="2347" data-decimals="0">2.347</span>
+            <span class="paradox__unit">nakes Puskesmas</span>
+          </div>
+          <div class="paradox__versus" id="paradox-title">tetapi hanya</div>
+          <div class="paradox__stat paradox__stat--right">
+            <span class="paradox__num" data-count="42" data-decimals="0">42</span>
+            <span class="paradox__unit">dokter</span>
+          </div>
+        </div>
+        <div class="paradox__copy">
+          <p>
+            <strong>Temuan Kunci:</strong> Menggabungkan data Puskesmas (2025) dan Layanan Desa (2026) mengungkap anomali besar.
+            <strong>Kab. Tasikmalaya</strong> memiliki <strong>2.347</strong> nakes Puskesmas (terbesar ke-5 di Jabar), namun hanya <strong>42</strong> di antaranya dokter (1,8%) — akibatnya <strong>35,9% desa</strong> (126 desa) tidak memiliki layanan dokter.
+          </p>
+          <p class="paradox__caption">Kab. Tasikmalaya · Puskesmas 2025 × Layanan Desa 2026</p>
+        </div>
+      </div>
+
+      <div class="klimaks-grid">
+        <div class="insight-panel" data-reveal>
+          <h3 class="panel-title">Korelasi Total Nakes Puskesmas vs % Desa Tanpa Dokter</h3>
+          <p class="panel-sub">Setiap gelembung = satu kabupaten · ukuran = jumlah dokter</p>
+          <div class="chart-wrap" id="chart-scatter" role="img" aria-label="Diagram sebar 19 kabupaten: sumbu horizontal total nakes Puskesmas 2025, sumbu vertikal persentase desa tanpa dokter 2026. Empat kabupaten berada di zona paradoks di atas 30%: Kuningan 39,9%, Tasikmalaya 35,9%, Garut 33,0%, dan Cianjur 32,5%."><svg viewBox="0 0 524 430" width="100%" role="presentation" aria-hidden="true" focusable="false" style="max-width:524px;font-family:var(--font-sans);"><line x1="48" y1="380.0" x2="508" y2="380.0" stroke="rgba(22,20,17,.11)" stroke-opacity="1" stroke-dasharray="2 3"></line><text x="40" y="384.0" text-anchor="end" font-size="10.4" fill="#655E54" font-family="var(--font-mono)">0%</text><line x1="48" y1="300.9" x2="508" y2="300.9" stroke="rgba(22,20,17,.11)" stroke-opacity="1" stroke-dasharray="2 3"></line><text x="40" y="304.9" text-anchor="end" font-size="10.4" fill="#655E54" font-family="var(--font-mono)">10%</text><line x1="48" y1="221.8" x2="508" y2="221.8" stroke="rgba(22,20,17,.11)" stroke-opacity="1" stroke-dasharray="2 3"></line><text x="40" y="225.8" text-anchor="end" font-size="10.4" fill="#655E54" font-family="var(--font-mono)">20%</text><line x1="48" y1="142.7" x2="508" y2="142.7" stroke="#E2471D" stroke-opacity=".6" stroke-dasharray="4 3"></line><text x="40" y="146.7" text-anchor="end" font-size="10.4" fill="#655E54" font-family="var(--font-mono)">30%</text><line x1="48" y1="63.6" x2="508" y2="63.6" stroke="rgba(22,20,17,.11)" stroke-opacity="1" stroke-dasharray="2 3"></line><text x="40" y="67.6" text-anchor="end" font-size="10.4" fill="#655E54" font-family="var(--font-mono)">40%</text><text x="99.1" y="405" text-anchor="middle" font-size="10.4" fill="#655E54" font-family="var(--font-mono)">1.000</text><text x="184.3" y="405" text-anchor="middle" font-size="10.4" fill="#655E54" font-family="var(--font-mono)">1.500</text><text x="269.5" y="405" text-anchor="middle" font-size="10.4" fill="#655E54" font-family="var(--font-mono)">2.000</text><text x="354.7" y="405" text-anchor="middle" font-size="10.4" fill="#655E54" font-family="var(--font-mono)">2.500</text><text x="439.9" y="405" text-anchor="middle" font-size="10.4" fill="#655E54" font-family="var(--font-mono)">3.000</text><text x="278.0" y="425" text-anchor="middle" font-size="10.6" fill="#655E54">Total Nakes Puskesmas (2025)</text><g class="scatter-zone"><rect x="278.0" y="39.8" width="213.0" height="98.9" rx="3" fill="rgba(226,71,29,.07)" stroke="#E2471D" stroke-opacity=".6" stroke-dasharray="3 3"></rect><text x="289.9" y="62.0" font-size="10" font-weight="700" fill="#B3300C">ZONA PARADOKS (&gt;30% tanpa dokter)</text></g><circle class="scatter-dot tip-target" cx="183.3" cy="64.3" r="6.6" fill="#E2471D" fill-opacity=".92" stroke="#B3300C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Kuningan: 39,9% desa tanpa dokter, 1.494 total nakes Puskesmas, 88 dokter" data-tip="&lt;strong&gt;Kab. Kuningan&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;39,9%&lt;/b&gt; (144/361)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.494&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;88 orang&lt;/b&gt;"></circle><text class="scatter-label" x="191.3" y="56.3" text-anchor="start" font-size="10.6" font-weight="700" fill="#B3300C">Kab. Kuningan</text><circle class="scatter-dot tip-target" cx="328.6" cy="96.0" r="5.0" fill="#E2471D" fill-opacity=".92" stroke="#B3300C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Tasikmalaya: 35,9% desa tanpa dokter, 2.347 total nakes Puskesmas, 42 dokter" data-tip="&lt;strong&gt;Kab. Tasikmalaya&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;35,9%&lt;/b&gt; (126/351)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;2.347&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;42 orang&lt;/b&gt;"></circle><text class="scatter-label" x="336.6" y="88.0" text-anchor="start" font-size="10.6" font-weight="700" fill="#B3300C">Kab. Tasikmalaya</text><circle class="scatter-dot tip-target" cx="472.2" cy="118.9" r="8.7" fill="#E2471D" fill-opacity=".92" stroke="#B3300C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Garut: 33,0% desa tanpa dokter, 3.190 total nakes Puskesmas, 156 dokter" data-tip="&lt;strong&gt;Kab. Garut&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;33,0%&lt;/b&gt; (139/421)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;3.190&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;156 orang&lt;/b&gt;"></circle><text class="scatter-label" x="464.2" y="136.9" text-anchor="end" font-size="10.6" font-weight="700" fill="#B3300C">Kab. Garut</text><circle class="scatter-dot tip-target" cx="295.7" cy="122.9" r="7.3" fill="#E2471D" fill-opacity=".92" stroke="#B3300C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Cianjur: 32,5% desa tanpa dokter, 2.154 total nakes Puskesmas, 108 dokter" data-tip="&lt;strong&gt;Kab. Cianjur&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;32,5%&lt;/b&gt; (115/354)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;2.154&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;108 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="203.4" cy="178.3" r="6.6" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Majalengka: 25,5% desa tanpa dokter, 1.612 total nakes Puskesmas, 89 dokter" data-tip="&lt;strong&gt;Kab. Majalengka&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;25,5%&lt;/b&gt; (84/330)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.612&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;89 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="194.7" cy="190.1" r="7.5" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Ciamis: 24,0% desa tanpa dokter, 1.561 total nakes Puskesmas, 116 dokter" data-tip="&lt;strong&gt;Kab. Ciamis&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;24,0%&lt;/b&gt; (62/258)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.561&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;116 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="94.2" cy="194.1" r="6.5" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Purwakarta: 23,5% desa tanpa dokter, 971 total nakes Puskesmas, 87 dokter" data-tip="&lt;strong&gt;Kab. Purwakarta&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;23,5%&lt;/b&gt; (43/183)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;971&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;87 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="112.4" cy="209.9" r="5.0" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Pangandaran: 21,5% desa tanpa dokter, 1.078 total nakes Puskesmas, 48 dokter" data-tip="&lt;strong&gt;Kab. Pangandaran&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;21,5%&lt;/b&gt; (20/93)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.078&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;48 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="339.7" cy="211.5" r="9.4" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Sukabumi: 21,3% desa tanpa dokter, 2.412 total nakes Puskesmas, 182 dokter" data-tip="&lt;strong&gt;Kab. Sukabumi&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;21,3%&lt;/b&gt; (81/381)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;2.412&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;182 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="427.1" cy="240.0" r="9.9" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Cirebon: 17,7% desa tanpa dokter, 2.925 total nakes Puskesmas, 201 dokter" data-tip="&lt;strong&gt;Kab. Cirebon&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;17,7%&lt;/b&gt; (73/412)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;2.925&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;201 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="244.3" cy="249.5" r="9.1" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Karawang: 16,5% desa tanpa dokter, 1.852 total nakes Puskesmas, 169 dokter" data-tip="&lt;strong&gt;Kab. Karawang&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;16,5%&lt;/b&gt; (49/297)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.852&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;169 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="238.3" cy="257.4" r="7.5" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Subang: 15,5% desa tanpa dokter, 1.817 total nakes Puskesmas, 116 dokter" data-tip="&lt;strong&gt;Kab. Subang&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;15,5%&lt;/b&gt; (38/245)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.817&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;116 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="210.4" cy="280.3" r="7.7" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Sumedang: 12,6% desa tanpa dokter, 1.653 total nakes Puskesmas, 122 dokter" data-tip="&lt;strong&gt;Kab. Sumedang&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;12,6%&lt;/b&gt; (34/270)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.653&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;122 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="125.9" cy="289.0" r="7.5" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Bandung Barat: 11,5% desa tanpa dokter, 1.157 total nakes Puskesmas, 115 dokter" data-tip="&lt;strong&gt;Kab. Bandung Barat&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;11,5%&lt;/b&gt; (19/165)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.157&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;115 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="256.7" cy="290.6" r="7.6" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Indramayu: 11,3% desa tanpa dokter, 1.925 total nakes Puskesmas, 118 dokter" data-tip="&lt;strong&gt;Kab. Indramayu&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;11,3%&lt;/b&gt; (35/309)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.925&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;118 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="233.2" cy="309.6" r="10.3" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Bandung: 8,9% desa tanpa dokter, 1.787 total nakes Puskesmas, 216 dokter" data-tip="&lt;strong&gt;Kab. Bandung&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;8,9%&lt;/b&gt; (24/270)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.787&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;216 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="204.2" cy="318.3" r="8.6" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Bekasi: 7,8% desa tanpa dokter, 1.617 total nakes Puskesmas, 150 dokter" data-tip="&lt;strong&gt;Kab. Bekasi&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;7,8%&lt;/b&gt; (14/179)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;1.617&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;150 orang&lt;/b&gt;"></circle><circle class="scatter-dot tip-target" cx="396.1" cy="336.5" r="11.7" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kab. Bogor: 5,5% desa tanpa dokter, 2.743 total nakes Puskesmas, 277 dokter" data-tip="&lt;strong&gt;Kab. Bogor&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;5,5%&lt;/b&gt; (23/416)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;2.743&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;277 orang&lt;/b&gt;"></circle><text class="scatter-label" x="389.1" y="328.5" text-anchor="end" font-size="10.6" font-weight="700" fill="#2C2823">Kab. Bogor</text><circle class="scatter-dot tip-target" cx="-8.9" cy="380.0" r="5.0" fill="#A9A094" fill-opacity=".82" stroke="#6E665C" stroke-width="1.1" tabindex="0" role="img" aria-label="Kota Banjar: 0,0% desa tanpa dokter, 366 total nakes Puskesmas, 25 dokter" data-tip="&lt;strong&gt;Kota Banjar&lt;/strong&gt;&lt;br/&gt;Desa tanpa dokter: &lt;b&gt;0,0%&lt;/b&gt; (0/16)&lt;br/&gt;Total Nakes PKM: &lt;b&gt;366&lt;/b&gt;&lt;br/&gt;Dokter PKM: &lt;b&gt;25 orang&lt;/b&gt;"></circle></svg></div>
+          <p class="panel-source">Sumber: Dataset Nakes Puskesmas 2025 (27 Kab/Kota) × Layanan Dokter Desa 2026 (19 Kabupaten). Arahkan kursor ke gelembung untuk rincian.</p>
+        </div>
+
+        <div class="rank-panel" data-reveal>
+          <h3 class="panel-title">Peringkat Dokter Puskesmas 27 Kab/Kota (2025)</h3>
+          <div class="rank-tools">
+            <input type="text" id="kab-search" class="search-input" placeholder="Cari Kabupaten/Kota..." aria-label="Cari Kabupaten atau Kota" autocomplete="off" />
+            <span class="rank-count" id="rank-count" aria-live="polite">27 wilayah</span>
+          </div>
+          <div class="rank-scroll">
+            <table class="rank-table">
+              <thead>
+                <tr>
+                  <th scope="col">Wilayah</th>
+                  <th scope="col" style="text-align:right;">Dokter</th>
+                  <th scope="col" style="text-align:right;">Total Nakes</th>
+                  <th scope="col" style="text-align:right;">Rasio Dokter</th>
+                </tr>
+              </thead>
+              <tbody id="pkm-rank-tbody"><tr><td>Kab. Bogor</td><td class="num dokter">277</td><td class="num">2.743</td><td class="num" style="color:var(--muted)">10,1%</td></tr><tr><td>Kota Depok</td><td class="num dokter">239</td><td class="num">1.153</td><td class="num" style="color:var(--muted)">20,7%</td></tr><tr><td>Kota Bandung</td><td class="num dokter">229</td><td class="num">1.666</td><td class="num" style="color:var(--muted)">13,7%</td></tr><tr><td>Kab. Bandung</td><td class="num dokter">216</td><td class="num">1.787</td><td class="num" style="color:var(--muted)">12,1%</td></tr><tr><td>Kab. Cirebon</td><td class="num dokter">201</td><td class="num">2.925</td><td class="num" style="color:var(--muted)">6,9%</td></tr><tr><td>Kota Bekasi</td><td class="num dokter">188</td><td class="num">1.315</td><td class="num" style="color:var(--muted)">14,3%</td></tr><tr><td>Kab. Sukabumi</td><td class="num dokter">182</td><td class="num">2.412</td><td class="num" style="color:var(--muted)">7,5%</td></tr><tr><td>Kab. Karawang</td><td class="num dokter">169</td><td class="num">1.852</td><td class="num" style="color:var(--muted)">9,1%</td></tr><tr><td>Kab. Garut</td><td class="num dokter">156</td><td class="num">3.190</td><td class="num" style="color:var(--muted)">4,9%</td></tr><tr><td>Kab. Bekasi</td><td class="num dokter">150</td><td class="num">1.617</td><td class="num" style="color:var(--muted)">9,3%</td></tr><tr><td>Kab. Sumedang</td><td class="num dokter">122</td><td class="num">1.653</td><td class="num" style="color:var(--muted)">7,4%</td></tr><tr><td>Kota Bogor</td><td class="num dokter">120</td><td class="num">811</td><td class="num" style="color:var(--muted)">14,8%</td></tr><tr><td>Kab. Indramayu</td><td class="num dokter">118</td><td class="num">1.925</td><td class="num" style="color:var(--muted)">6,1%</td></tr><tr><td>Kab. Ciamis</td><td class="num dokter">116</td><td class="num">1.561</td><td class="num" style="color:var(--muted)">7,4%</td></tr><tr><td>Kab. Subang</td><td class="num dokter">116</td><td class="num">1.817</td><td class="num" style="color:var(--muted)">6,4%</td></tr><tr><td>Kab. Bandung Barat</td><td class="num dokter">115</td><td class="num">1.157</td><td class="num" style="color:var(--muted)">9,9%</td></tr><tr><td>Kab. Cianjur</td><td class="num dokter">108</td><td class="num">2.154</td><td class="num" style="color:var(--muted)">5,0%</td></tr><tr><td>Kota Tasikmalaya</td><td class="num dokter">99</td><td class="num">1.015</td><td class="num" style="color:var(--muted)">9,8%</td></tr><tr><td>Kota Cirebon</td><td class="num dokter">92</td><td class="num">648</td><td class="num" style="color:var(--muted)">14,2%</td></tr><tr><td>Kab. Majalengka</td><td class="num dokter">89</td><td class="num">1.612</td><td class="num" style="color:var(--muted)">5,5%</td></tr><tr><td>Kab. Kuningan</td><td class="num dokter">88</td><td class="num">1.494</td><td class="num" style="color:var(--muted)">5,9%</td></tr><tr><td>Kab. Purwakarta</td><td class="num dokter">87</td><td class="num">971</td><td class="num" style="color:var(--muted)">9,0%</td></tr><tr><td>Kota Cimahi</td><td class="num dokter">75</td><td class="num">379</td><td class="num" style="color:var(--muted)">19,8%</td></tr><tr><td>Kota Sukabumi</td><td class="num dokter">67</td><td class="num">345</td><td class="num" style="color:var(--muted)">19,4%</td></tr><tr class="is-low"><td>Kab. Pangandaran</td><td class="num dokter">48</td><td class="num">1.078</td><td class="num" style="color:var(--muted)">4,5%</td></tr><tr class="is-low"><td>Kab. Tasikmalaya</td><td class="num dokter">42</td><td class="num">2.347</td><td class="num" style="color:var(--muted)">1,8%</td></tr><tr class="is-low"><td>Kota Banjar</td><td class="num dokter">25</td><td class="num">366</td><td class="num" style="color:var(--muted)">6,8%</td></tr></tbody>
+            </table>
+          </div>
+          <p class="panel-source">Sumber: Dataset Tenaga Kesehatan Puskesmas Jabar 2025. Rasio = dokter ÷ total nakes Puskesmas.</p>
+        </div>
+      </div>
+
+      <!-- EKSPLORASI TAMBAHAN: FASKES MIKRO -->
+      <div class="faskes">
+        <div class="faskes__head">
+          <div>
+            <span class="eyebrow" data-reveal>Eksplorasi Tambahan · Infrastruktur Faskes</span>
+            <h3 class="faskes__title" data-reveal>Potret Infrastruktur: Kabupaten vs Kecamatan Perkotaan</h3>
+          </div>
+          <div class="controls" role="group" aria-label="Pilih tampilan infrastruktur faskes" data-reveal>
+            <button class="tab-btn is-active" type="button" data-faskes-mode="kab" aria-pressed="true">Kab. Subang vs Sukabumi (2024)</button>
+            <button class="tab-btn" type="button" data-faskes-mode="kec" aria-pressed="false">3 Kecamatan Kota Bandung</button>
+          </div>
+        </div>
+
+        <div class="faskes__body">
+          <div class="faskes__aside" data-reveal>
+            <p class="narrative" id="faskes-narrative" aria-live="polite">Perbandingan infrastruktur kesehatan tingkat kabupaten tahun <strong>2024</strong>: <strong>Kab. Subang</strong> bertumpu pada jaringan Posyandu (1.928 unit) dan Polindes (111), sedangkan <strong>Kab. Sukabumi</strong> mencatat 206 Apotek, 170 Pustu, dan 100 Klinik Pratama.</p>
+            <p class="panel-source" id="faskes-source">Sumber: Dataset Jumlah Faskes Kab. Subang &amp; Kab. Sukabumi (2024). Posyandu Subang (1.928 unit) tidak diplot agar skala grafik terbaca; nilai nol tidak ditampilkan.</p>
+          </div>
+          <div class="chart-wrap" id="chart-faskes" role="img" aria-label="Grafik batang perbandingan jumlah fasilitas kesehatan Kab. Sukabumi dan Kab. Subang 2024, tidak termasuk Posyandu Subang."><svg viewBox="0 0 722 518" width="100%" role="presentation" aria-hidden="true" focusable="false" style="max-width:722px;font-family:var(--font-sans);"><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Apotek: 206 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Apotek&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;206&lt;/b&gt; unit faskes"><rect x="0" y="16" width="722" height="27" fill="transparent"></rect><text x="224.75" y="33.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Apotek</tspan></text><rect class="bar" x="234.75" y="21.5" width="390.2" height="16" fill="#2C2823"></rect><text x="632.0" y="33.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">206</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Puskesmas Pembantu: 170 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Puskesmas Pembantu&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;170&lt;/b&gt; unit faskes"><rect x="0" y="43" width="722" height="27" fill="transparent"></rect><text x="224.75" y="60.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Puskesmas Pembantu</tspan></text><rect class="bar" x="234.75" y="48.5" width="322.0" height="16" fill="#2C2823"></rect><text x="563.8" y="60.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">170</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Subang, Klinik Pratama: 122 unit faskes" data-tip="&lt;strong&gt;Subang · Klinik Pratama&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;122&lt;/b&gt; unit faskes"><rect x="0" y="70" width="722" height="27" fill="transparent"></rect><text x="224.75" y="87.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Subang</tspan><tspan fill="#655E54"> · Klinik Pratama</tspan></text><rect class="bar" x="234.75" y="75.5" width="231.1" height="16" fill="#E2471D"></rect><text x="472.9" y="87.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">122</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Subang, Polindes: 111 unit faskes" data-tip="&lt;strong&gt;Subang · Polindes&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;111&lt;/b&gt; unit faskes"><rect x="0" y="97" width="722" height="27" fill="transparent"></rect><text x="224.75" y="114.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Subang</tspan><tspan fill="#655E54"> · Polindes</tspan></text><rect class="bar" x="234.75" y="102.5" width="210.3" height="16" fill="#E2471D"></rect><text x="452.0" y="114.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">111</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Klinik Pratama: 100 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Klinik Pratama&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;100&lt;/b&gt; unit faskes"><rect x="0" y="124" width="722" height="27" fill="transparent"></rect><text x="224.75" y="141.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Klinik Pratama</tspan></text><rect class="bar" x="234.75" y="129.5" width="189.4" height="16" fill="#2C2823"></rect><text x="431.2" y="141.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">100</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Puskesmas Keliling: 54 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Puskesmas Keliling&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;54&lt;/b&gt; unit faskes"><rect x="0" y="151" width="722" height="27" fill="transparent"></rect><text x="224.75" y="168.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Puskesmas Keliling</tspan></text><rect class="bar" x="234.75" y="156.5" width="102.3" height="16" fill="#2C2823"></rect><text x="344.0" y="168.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">54</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Subang, Puskesmas Pembantu: 52 unit faskes" data-tip="&lt;strong&gt;Subang · Puskesmas Pembantu&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;52&lt;/b&gt; unit faskes"><rect x="0" y="178" width="722" height="27" fill="transparent"></rect><text x="224.75" y="195.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Subang</tspan><tspan fill="#655E54"> · Puskesmas Pembantu</tspan></text><rect class="bar" x="234.75" y="183.5" width="98.5" height="16" fill="#E2471D"></rect><text x="340.3" y="195.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">52</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Puskesmas Non Rawat Inap: 48 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Puskesmas Non Rawat Inap&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;48&lt;/b&gt; unit faskes"><rect x="0" y="205" width="722" height="27" fill="transparent"></rect><text x="224.75" y="222.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Puskesmas Non Rawat Inap</tspan></text><rect class="bar" x="234.75" y="210.5" width="90.9" height="16" fill="#2C2823"></rect><text x="332.7" y="222.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">48</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Subang, Puskesmas: 40 unit faskes" data-tip="&lt;strong&gt;Subang · Puskesmas&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;40&lt;/b&gt; unit faskes"><rect x="0" y="232" width="722" height="27" fill="transparent"></rect><text x="224.75" y="249.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Subang</tspan><tspan fill="#655E54"> · Puskesmas</tspan></text><rect class="bar" x="234.75" y="237.5" width="75.8" height="16" fill="#E2471D"></rect><text x="317.5" y="249.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">40</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Toko Obat: 18 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Toko Obat&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;18&lt;/b&gt; unit faskes"><rect x="0" y="259" width="722" height="27" fill="transparent"></rect><text x="224.75" y="276.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Toko Obat</tspan></text><rect class="bar" x="234.75" y="264.5" width="34.1" height="16" fill="#2C2823"></rect><text x="275.8" y="276.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">18</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Puskesmas Rawat Inap: 10 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Puskesmas Rawat Inap&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;10&lt;/b&gt; unit faskes"><rect x="0" y="286" width="722" height="27" fill="transparent"></rect><text x="224.75" y="303.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Puskesmas Rawat Inap</tspan></text><rect class="bar" x="234.75" y="291.5" width="18.9" height="16" fill="#2C2823"></rect><text x="260.7" y="303.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">10</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Subang, Rumah Sakit: 10 unit faskes" data-tip="&lt;strong&gt;Subang · Rumah Sakit&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;10&lt;/b&gt; unit faskes"><rect x="0" y="313" width="722" height="27" fill="transparent"></rect><text x="224.75" y="330.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Subang</tspan><tspan fill="#655E54"> · Rumah Sakit</tspan></text><rect class="bar" x="234.75" y="318.5" width="18.9" height="16" fill="#E2471D"></rect><text x="260.7" y="330.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">10</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Rumah Sakit Umum: 9 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Rumah Sakit Umum&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;9&lt;/b&gt; unit faskes"><rect x="0" y="340" width="722" height="27" fill="transparent"></rect><text x="224.75" y="357.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Rumah Sakit Umum</tspan></text><rect class="bar" x="234.75" y="345.5" width="17.0" height="16" fill="#2C2823"></rect><text x="258.8" y="357.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">9</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Klinik Utama: 9 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Klinik Utama&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;9&lt;/b&gt; unit faskes"><rect x="0" y="367" width="722" height="27" fill="transparent"></rect><text x="224.75" y="384.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Klinik Utama</tspan></text><rect class="bar" x="234.75" y="372.5" width="17.0" height="16" fill="#2C2823"></rect><text x="258.8" y="384.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">9</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Subang, Klinik Utama: 7 unit faskes" data-tip="&lt;strong&gt;Subang · Klinik Utama&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;7&lt;/b&gt; unit faskes"><rect x="0" y="394" width="722" height="27" fill="transparent"></rect><text x="224.75" y="411.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Subang</tspan><tspan fill="#655E54"> · Klinik Utama</tspan></text><rect class="bar" x="234.75" y="399.5" width="13.3" height="16" fill="#E2471D"></rect><text x="255.0" y="411.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">7</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Laboratorium Kesehatan: 3 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Laboratorium Kesehatan&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;3&lt;/b&gt; unit faskes"><rect x="0" y="421" width="722" height="27" fill="transparent"></rect><text x="224.75" y="438.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Laboratorium Kesehatan</tspan></text><rect class="bar" x="234.75" y="426.5" width="5.7" height="16" fill="#2C2823"></rect><text x="247.4" y="438.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">3</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Sukabumi, Unit Transfusi Darah: 2 unit faskes" data-tip="&lt;strong&gt;Sukabumi · Unit Transfusi Darah&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;2&lt;/b&gt; unit faskes"><rect x="0" y="448" width="722" height="27" fill="transparent"></rect><text x="224.75" y="465.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Sukabumi</tspan><tspan fill="#655E54"> · Unit Transfusi Darah</tspan></text><rect class="bar" x="234.75" y="453.5" width="3.8" height="16" fill="#2C2823"></rect><text x="245.5" y="465.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">2</text></g><g class="tip-target bar-row" tabindex="0" role="img" aria-label="Subang, Rumah Sakit Khusus: 1 unit faskes" data-tip="&lt;strong&gt;Subang · Rumah Sakit Khusus&lt;/strong&gt;&lt;br/&gt;&lt;b&gt;1&lt;/b&gt; unit faskes"><rect x="0" y="475" width="722" height="27" fill="transparent"></rect><text x="224.75" y="492.5" text-anchor="end" font-size="11.6" fill="#2C2823"><tspan font-weight="700" fill="#161411">Subang</tspan><tspan fill="#655E54"> · Rumah Sakit Khusus</tspan></text><rect class="bar" x="234.75" y="480.5" width="3.0" height="16" fill="#E2471D"></rect><text x="244.8" y="492.5" font-size="11.5" font-family="var(--font-mono)" fill="#2C2823">1</text></g></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resolusi" class="chapter chapter--resolusi" aria-labelledby="resolusi-title">
+    <div class="wrap">
+      <div class="resolusi-grid">
+        <header class="chapter-head resolusi-aside">
+          <div class="chapter-marker" data-reveal>
+            <span class="chapter-no">06</span><span class="chapter-rule" aria-hidden="true"></span><span>Resolusi</span>
+          </div>
+          <p class="chapter-origin" data-reveal>Bagian 5 · Pilar 4: Resolusi &amp; Rekomendasi Aksi</p>
+          <h2 class="chapter-title" id="resolusi-title">
+            <span class="line"><span class="line-inner">Dari temuan</span></span>
+            <span class="line"><span class="line-inner"><em>menuju tindakan.</em></span></span>
+          </h2>
+          <p class="chapter-subtitle" data-reveal>Implikasi Kebijakan &amp; Kelayakan Riset Lanjutan</p>
+          <p class="chapter-lede" data-reveal>
+            Dari analisis mendalam terhadap 10 dataset, berikut rekomendasi konkret untuk perencana kesehatan daerah dan arah pemodelan tipologi desa pada tahap akhir proyek.
+          </p>
+          <div class="resolusi-count" data-reveal aria-label="Tiga rekomendasi aksi">
+            <strong>03</strong><span>rekomendasi aksi</span>
+          </div>
+        </header>
+
+        <div class="rec-list">
+          <article class="rec-item rec-item--urgent" data-reveal>
+            <h3><span class="rec-num">1.</span> Intervensi Khusus 4 Kabupaten Prioritas</h3>
+            <p>
+              Fokuskan penempatan dan insentif dokter umum di <strong>Kab. Kuningan (39,9%)</strong>, <strong>Kab. Tasikmalaya (35,9%)</strong>, <strong>Kab. Garut (33,0%)</strong>, dan <strong>Kab. Cianjur (32,5%)</strong> yang menyumbang hampir separuh desa tanpa dokter di dataset.
+            </p>
+          </article>
+
+          <article class="rec-item" data-reveal>
+            <h3><span class="rec-num">2.</span> Ubah Metrik dari "Total Nakes" ke "Komposisi Dokter"</h3>
+            <p>
+              Kasus Tasikmalaya membuktikan bahwa tingginya total nakes Puskesmas menutupi krisis dokter. Pemodelan <em>clustering</em> wajib memasukkan rasio dokter terhadap total nakes sebagai fitur utama Kelompok A.
+            </p>
+          </article>
+
+          <article class="rec-item" data-reveal>
+            <h3><span class="rec-num">3.</span> Standarisasi Skema Data Open Data</h3>
+            <p>
+              Perbedaan label status (<code>ADA</code> vs <code>TERSEDIA</code>) dan perbedaan granulasi wilayah (Kabupaten vs Kelurahan) perlu disatukan melalui kamus kode wilayah BPS/Kemendagri agar <em>pipeline</em> dapat dijalankan ulang secara otomatis.
+            </p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="anggota" class="chapter chapter--team" aria-labelledby="team-title">
+    <div class="wrap">
+      <header class="chapter-head team-head">
+        <div>
+          <div class="chapter-marker" data-reveal>
+            <span class="chapter-no">07</span><span class="chapter-rule" aria-hidden="true"></span><span>Anggota</span>
+          </div>
+        </div>
+        <div class="team-meta-block" data-reveal>
+          <h3>Anggota Kelompok</h3>
+        </div>
+      </header>
+
+      <div class="team-grid" data-stagger>
+        <article class="member" tabindex="0" aria-label="Kevin Firman Maulana, NIM 10125276, Anggota Kelompok">
+          <div class="member__portrait" aria-hidden="true">
+            <span class="member__initials">KF</span>
+            <img class="member__photo" src="./assets/foto/kevin.jpeg" alt="" width="604" height="806" loading="lazy" decoding="async" style="object-position:50% 45%" />
+            <span class="member__index">01</span>
+          </div>
+          <div class="member__body">
+            <h3 class="member__name">Kevin Firman Maulana</h3>
+            <dl class="member__meta">
+              <div><dt>NIM</dt><dd>10125276</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="member" tabindex="0" aria-label="Fadly Afrizza, NIM 10125293, Anggota Kelompok">
+          <div class="member__portrait" aria-hidden="true">
+            <span class="member__initials">FA</span>
+            <img class="member__photo" src="./assets/foto/fadly.webp" alt="" width="612" height="1089" loading="lazy" decoding="async" style="object-position:50% 23%" />
+            <span class="member__index">02</span>
+          </div>
+          <div class="member__body">
+            <h3 class="member__name">Fadly Afrizza</h3>
+            <dl class="member__meta">
+              <div><dt>NIM</dt><dd>10125293</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="member" tabindex="0" aria-label="Nadia Azka Choerunnisa, NIM 10125295, Anggota Kelompok">
+          <div class="member__portrait" aria-hidden="true">
+            <span class="member__initials">NA</span>
+            <img class="member__photo" src="./assets/foto/nadia.webp" alt="" width="898" height="1600" loading="lazy" decoding="async" style="object-position:50% 42%" />
+            <span class="member__index">03</span>
+          </div>
+          <div class="member__body">
+            <h3 class="member__name">Nadia Azka Choerunnisa</h3>
+            <dl class="member__meta">
+              <div><dt>NIM</dt><dd>10125295</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="member" tabindex="0" aria-label="Siti Nuraeni Febrianti, NIM 10125309, Anggota Kelompok">
+          <div class="member__portrait" aria-hidden="true">
+            <span class="member__initials">SF</span>
+            <img class="member__photo" src="./assets/foto/febi.webp" alt="" width="1440" height="1080" loading="lazy" decoding="async" style="object-position:51% 50%" />
+            <span class="member__index">04</span>
+          </div>
+          <div class="member__body">
+            <h3 class="member__name">Siti Nuraeni Febrianti</h3>
+            <dl class="member__meta">
+              <div><dt>NIM</dt><dd>10125309</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="member" tabindex="0" aria-label="Reva Kevina Jerry Nasir, NIM 10125324, Anggota Kelompok">
+          <div class="member__portrait" aria-hidden="true">
+            <span class="member__initials">RK</span>
+            <img class="member__photo" src="./assets/foto/reva.webp" alt="" width="1280" height="914" loading="lazy" decoding="async" style="object-position:52% 50%" />
+            <span class="member__index">05</span>
+          </div>
+          <div class="member__body">
+            <h3 class="member__name">Reva Kevina Jerry Nasir</h3>
+            <dl class="member__meta">
+              <div><dt>NIM</dt><dd>10125324</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+
+      <footer class="colophon">
+        <div><br />Laporan Data Storytelling · Pengantar Sains Data · Kelompok 3</div>
+        <div>Sumber data: <strong>Open Data Jabar</strong> · 10 dataset bersih (2016–2026)</div>
+        <a href="#hero">Kembali ke atas ↑</a>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<div id="tooltip" class="tooltip" role="status" aria-live="polite"></div>
+
+<script src="./assets/gsap.min.js"></script>
+<script src="./assets/ScrollTrigger.min.js"></script>
+
+<script src="./assets/script.js"></script>
+
+</body>
+</html>
