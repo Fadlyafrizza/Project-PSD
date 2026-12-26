@@ -1,4 +1,3 @@
-
 const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersedia": 207, "tidak": 154, "total": 361, "pct_tidak": 42.7}, {"kab": "KABUPATEN CIANJUR", "tersedia": 226, "tidak": 128, "total": 354, "pct_tidak": 36.2}, {"kab": "KABUPATEN TASIKMALAYA", "tersedia": 231, "tidak": 120, "total": 351, "pct_tidak": 34.2}, {"kab": "KABUPATEN GARUT", "tersedia": 292, "tidak": 129, "total": 421, "pct_tidak": 30.6}, {"kab": "KABUPATEN CIAMIS", "tersedia": 182, "tidak": 76, "total": 258, "pct_tidak": 29.5}, {"kab": "KABUPATEN MAJALENGKA", "tersedia": 241, "tidak": 89, "total": 330, "pct_tidak": 27.0}, {"kab": "KABUPATEN PURWAKARTA", "tersedia": 138, "tidak": 45, "total": 183, "pct_tidak": 24.6}, {"kab": "KABUPATEN SUKABUMI", "tersedia": 304, "tidak": 77, "total": 381, "pct_tidak": 20.2}, {"kab": "KABUPATEN CIREBON", "tersedia": 334, "tidak": 78, "total": 412, "pct_tidak": 18.9}, {"kab": "KABUPATEN KARAWANG", "tersedia": 255, "tidak": 42, "total": 297, "pct_tidak": 14.1}, {"kab": "KABUPATEN SUBANG", "tersedia": 214, "tidak": 31, "total": 245, "pct_tidak": 12.7}, {"kab": "KABUPATEN SUMEDANG", "tersedia": 236, "tidak": 34, "total": 270, "pct_tidak": 12.6}, {"kab": "KOTA BANJAR", "tersedia": 14, "tidak": 2, "total": 16, "pct_tidak": 12.5}, {"kab": "KABUPATEN INDRAMAYU", "tersedia": 272, "tidak": 37, "total": 309, "pct_tidak": 12.0}, {"kab": "KABUPATEN BANDUNG BARAT", "tersedia": 147, "tidak": 18, "total": 165, "pct_tidak": 10.9}, {"kab": "KABUPATEN BANDUNG", "tersedia": 241, "tidak": 29, "total": 270, "pct_tidak": 10.7}, {"kab": "KABUPATEN BEKASI", "tersedia": 161, "tidak": 18, "total": 179, "pct_tidak": 10.1}, {"kab": "KABUPATEN PANGANDARAN", "tersedia": 84, "tidak": 9, "total": 93, "pct_tidak": 9.7}, {"kab": "KABUPATEN BOGOR", "tersedia": 391, "tidak": 25, "total": 416, "pct_tidak": 6.0}], "2026": [{"kab": "KABUPATEN KUNINGAN", "tersedia": 217, "tidak": 144, "total": 361, "pct_tidak": 39.9}, {"kab": "KABUPATEN TASIKMALAYA", "tersedia": 225, "tidak": 126, "total": 351, "pct_tidak": 35.9}, {"kab": "KABUPATEN GARUT", "tersedia": 282, "tidak": 139, "total": 421, "pct_tidak": 33.0}, {"kab": "KABUPATEN CIANJUR", "tersedia": 239, "tidak": 115, "total": 354, "pct_tidak": 32.5}, {"kab": "KABUPATEN MAJALENGKA", "tersedia": 246, "tidak": 84, "total": 330, "pct_tidak": 25.5}, {"kab": "KABUPATEN CIAMIS", "tersedia": 196, "tidak": 62, "total": 258, "pct_tidak": 24.0}, {"kab": "KABUPATEN PURWAKARTA", "tersedia": 140, "tidak": 43, "total": 183, "pct_tidak": 23.5}, {"kab": "KABUPATEN PANGANDARAN", "tersedia": 73, "tidak": 20, "total": 93, "pct_tidak": 21.5}, {"kab": "KABUPATEN SUKABUMI", "tersedia": 300, "tidak": 81, "total": 381, "pct_tidak": 21.3}, {"kab": "KABUPATEN CIREBON", "tersedia": 339, "tidak": 73, "total": 412, "pct_tidak": 17.7}, {"kab": "KABUPATEN KARAWANG", "tersedia": 248, "tidak": 49, "total": 297, "pct_tidak": 16.5}, {"kab": "KABUPATEN SUBANG", "tersedia": 207, "tidak": 38, "total": 245, "pct_tidak": 15.5}, {"kab": "KABUPATEN SUMEDANG", "tersedia": 236, "tidak": 34, "total": 270, "pct_tidak": 12.6}, {"kab": "KABUPATEN BANDUNG BARAT", "tersedia": 146, "tidak": 19, "total": 165, "pct_tidak": 11.5}, {"kab": "KABUPATEN INDRAMAYU", "tersedia": 274, "tidak": 35, "total": 309, "pct_tidak": 11.3}, {"kab": "KABUPATEN BANDUNG", "tersedia": 246, "tidak": 24, "total": 270, "pct_tidak": 8.9}, {"kab": "KABUPATEN BEKASI", "tersedia": 165, "tidak": 14, "total": 179, "pct_tidak": 7.8}, {"kab": "KABUPATEN BOGOR", "tersedia": 393, "tidak": 23, "total": 416, "pct_tidak": 5.5}, {"kab": "KOTA BANJAR", "tersedia": 16, "tidak": 0, "total": 16, "pct_tidak": 0.0}]}, "bidan": {"2025": [{"kab": "KABUPATEN BANDUNG BARAT", "tersedia": 164, "tidak": 1, "total": 165, "pct_tidak": 0.6}, {"kab": "KABUPATEN PURWAKARTA", "tersedia": 182, "tidak": 1, "total": 183, "pct_tidak": 0.5}, {"kab": "KABUPATEN BANDUNG", "tersedia": 269, "tidak": 1, "total": 270, "pct_tidak": 0.4}, {"kab": "KABUPATEN INDRAMAYU", "tersedia": 308, "tidak": 1, "total": 309, "pct_tidak": 0.3}, {"kab": "KABUPATEN KARAWANG", "tersedia": 296, "tidak": 1, "total": 297, "pct_tidak": 0.3}, {"kab": "KABUPATEN BEKASI", "tersedia": 179, "tidak": 0, "total": 179, "pct_tidak": 0.0}, {"kab": "KABUPATEN BOGOR", "tersedia": 416, "tidak": 0, "total": 416, "pct_tidak": 0.0}, {"kab": "KABUPATEN CIAMIS", "tersedia": 258, "tidak": 0, "total": 258, "pct_tidak": 0.0}, {"kab": "KABUPATEN CIANJUR", "tersedia": 354, "tidak": 0, "total": 354, "pct_tidak": 0.0}, {"kab": "KABUPATEN CIREBON", "tersedia": 412, "tidak": 0, "total": 412, "pct_tidak": 0.0}, {"kab": "KABUPATEN GARUT", "tersedia": 421, "tidak": 0, "total": 421, "pct_tidak": 0.0}, {"kab": "KABUPATEN KUNINGAN", "tersedia": 361, "tidak": 0, "total": 361, "pct_tidak": 0.0}, {"kab": "KABUPATEN MAJALENGKA", "tersedia": 330, "tidak": 0, "total": 330, "pct_tidak": 0.0}, {"kab": "KABUPATEN PANGANDARAN", "tersedia": 93, "tidak": 0, "total": 93, "pct_tidak": 0.0}, {"kab": "KABUPATEN SUBANG", "tersedia": 245, "tidak": 0, "total": 245, "pct_tidak": 0.0}, {"kab": "KABUPATEN SUKABUMI", "tersedia": 381, "tidak": 0, "total": 381, "pct_tidak": 0.0}, {"kab": "KABUPATEN SUMEDANG", "tersedia": 270, "tidak": 0, "total": 270, "pct_tidak": 0.0}, {"kab": "KABUPATEN TASIKMALAYA", "tersedia": 351, "tidak": 0, "total": 351, "pct_tidak": 0.0}, {"kab": "KOTA BANJAR", "tersedia": 16, "tidak": 0, "total": 16, "pct_tidak": 0.0}], "2026": [{"kab": "KOTA BANJAR", "tersedia": 15, "tidak": 1, "total": 16, "pct_tidak": 6.2}, {"kab": "KABUPATEN PANGANDARAN", "tersedia": 92, "tidak": 1, "total": 93, "pct_tidak": 1.1}, {"kab": "KABUPATEN BANDUNG BARAT", "tersedia": 164, "tidak": 1, "total": 165, "pct_tidak": 0.6}, {"kab": "KABUPATEN BEKASI", "tersedia": 178, "tidak": 1, "total": 179, "pct_tidak": 0.6}, {"kab": "KABUPATEN INDRAMAYU", "tersedia": 307, "tidak": 2, "total": 309, "pct_tidak": 0.6}, {"kab": "KABUPATEN PURWAKARTA", "tersedia": 182, "tidak": 1, "total": 183, "pct_tidak": 0.5}, {"kab": "KABUPATEN SUBANG", "tersedia": 244, "tidak": 1, "total": 245, "pct_tidak": 0.4}, {"kab": "KABUPATEN KARAWANG", "tersedia": 296, "tidak": 1, "total": 297, "pct_tidak": 0.3}, {"kab": "KABUPATEN MAJALENGKA", "tersedia": 329, "tidak": 1, "total": 330, "pct_tidak": 0.3}, {"kab": "KABUPATEN SUKABUMI", "tersedia": 380, "tidak": 1, "total": 381, "pct_tidak": 0.3}, {"kab": "KABUPATEN BANDUNG", "tersedia": 270, "tidak": 0, "total": 270, "pct_tidak": 0.0}, {"kab": "KABUPATEN BOGOR", "tersedia": 416, "tidak": 0, "total": 416, "pct_tidak": 0.0}, {"kab": "KABUPATEN CIAMIS", "tersedia": 258, "tidak": 0, "total": 258, "pct_tidak": 0.0}, {"kab": "KABUPATEN CIANJUR", "tersedia": 354, "tidak": 0, "total": 354, "pct_tidak": 0.0}, {"kab": "KABUPATEN CIREBON", "tersedia": 412, "tidak": 0, "total": 412, "pct_tidak": 0.0}, {"kab": "KABUPATEN GARUT", "tersedia": 421, "tidak": 0, "total": 421, "pct_tidak": 0.0}, {"kab": "KABUPATEN KUNINGAN", "tersedia": 361, "tidak": 0, "total": 361, "pct_tidak": 0.0}, {"kab": "KABUPATEN SUMEDANG", "tersedia": 270, "tidak": 0, "total": 270, "pct_tidak": 0.0}, {"kab": "KABUPATEN TASIKMALAYA", "tersedia": 351, "tidak": 0, "total": 351, "pct_tidak": 0.0}]}, "nakes_lain": {"2025": [{"kab": "KABUPATEN BANDUNG BARAT", "tersedia": 128, "tidak": 37, "total": 165, "pct_tidak": 22.4}, {"kab": "KABUPATEN KUNINGAN", "tersedia": 288, "tidak": 73, "total": 361, "pct_tidak": 20.2}, {"kab": "KABUPATEN CIANJUR", "tersedia": 285, "tidak": 69, "total": 354, "pct_tidak": 19.5}, {"kab": "KABUPATEN MAJALENGKA", "tersedia": 267, "tidak": 63, "total": 330, "pct_tidak": 19.1}, {"kab": "KABUPATEN GARUT", "tersedia": 345, "tidak": 76, "total": 421, "pct_tidak": 18.1}, {"kab": "KABUPATEN BEKASI", "tersedia": 150, "tidak": 29, "total": 179, "pct_tidak": 16.2}, {"kab": "KABUPATEN BANDUNG", "tersedia": 231, "tidak": 39, "total": 270, "pct_tidak": 14.4}, {"kab": "KABUPATEN CIREBON", "tersedia": 354, "tidak": 58, "total": 412, "pct_tidak": 14.1}, {"kab": "KABUPATEN SUBANG", "tersedia": 212, "tidak": 33, "total": 245, "pct_tidak": 13.5}, {"kab": "KABUPATEN SUKABUMI", "tersedia": 330, "tidak": 51, "total": 381, "pct_tidak": 13.4}, {"kab": "KABUPATEN TASIKMALAYA", "tersedia": 304, "tidak": 47, "total": 351, "pct_tidak": 13.4}, {"kab": "KABUPATEN INDRAMAYU", "tersedia": 270, "tidak": 39, "total": 309, "pct_tidak": 12.6}, {"kab": "KABUPATEN KARAWANG", "tersedia": 260, "tidak": 37, "total": 297, "pct_tidak": 12.5}, {"kab": "KOTA BANJAR", "tersedia": 14, "tidak": 2, "total": 16, "pct_tidak": 12.5}, {"kab": "KABUPATEN SUMEDANG", "tersedia": 241, "tidak": 29, "total": 270, "pct_tidak": 10.7}, {"kab": "KABUPATEN BOGOR", "tersedia": 372, "tidak": 44, "total": 416, "pct_tidak": 10.6}, {"kab": "KABUPATEN PURWAKARTA", "tersedia": 165, "tidak": 18, "total": 183, "pct_tidak": 9.8}, {"kab": "KABUPATEN CIAMIS", "tersedia": 238, "tidak": 20, "total": 258, "pct_tidak": 7.8}, {"kab": "KABUPATEN PANGANDARAN", "tersedia": 86, "tidak": 7, "total": 93, "pct_tidak": 7.5}], "2026": [{"kab": "KABUPATEN BANDUNG BARAT", "tersedia": 128, "tidak": 37, "total": 165, "pct_tidak": 22.4}, {"kab": "KABUPATEN KUNINGAN", "tersedia": 283, "tidak": 78, "total": 361, "pct_tidak": 21.6}, {"kab": "KABUPATEN CIANJUR", "tersedia": 287, "tidak": 67, "total": 354, "pct_tidak": 18.9}, {"kab": "KABUPATEN GARUT", "tersedia": 346, "tidak": 75, "total": 421, "pct_tidak": 17.8}, {"kab": "KABUPATEN MAJALENGKA", "tersedia": 275, "tidak": 55, "total": 330, "pct_tidak": 16.7}, {"kab": "KABUPATEN SUKABUMI", "tersedia": 323, "tidak": 58, "total": 381, "pct_tidak": 15.2}, {"kab": "KABUPATEN SUBANG", "tersedia": 208, "tidak": 37, "total": 245, "pct_tidak": 15.1}, {"kab": "KABUPATEN TASIKMALAYA", "tersedia": 300, "tidak": 51, "total": 351, "pct_tidak": 14.5}, {"kab": "KABUPATEN PANGANDARAN", "tersedia": 81, "tidak": 12, "total": 93, "pct_tidak": 12.9}, {"kab": "KABUPATEN BANDUNG", "tersedia": 236, "tidak": 34, "total": 270, "pct_tidak": 12.6}, {"kab": "KABUPATEN CIREBON", "tersedia": 360, "tidak": 52, "total": 412, "pct_tidak": 12.6}, {"kab": "KABUPATEN BEKASI", "tersedia": 157, "tidak": 22, "total": 179, "pct_tidak": 12.3}, {"kab": "KABUPATEN KARAWANG", "tersedia": 261, "tidak": 36, "total": 297, "pct_tidak": 12.1}, {"kab": "KABUPATEN BOGOR", "tersedia": 378, "tidak": 38, "total": 416, "pct_tidak": 9.1}, {"kab": "KABUPATEN INDRAMAYU", "tersedia": 281, "tidak": 28, "total": 309, "pct_tidak": 9.1}, {"kab": "KABUPATEN PURWAKARTA", "tersedia": 167, "tidak": 16, "total": 183, "pct_tidak": 8.7}, {"kab": "KABUPATEN CIAMIS", "tersedia": 236, "tidak": 22, "total": 258, "pct_tidak": 8.5}, {"kab": "KABUPATEN SUMEDANG", "tersedia": 250, "tidak": 20, "total": 270, "pct_tidak": 7.4}, {"kab": "KOTA BANJAR", "tersedia": 15, "tidak": 1, "total": 16, "pct_tidak": 6.2}]}}, "pkm_trend": {"ATLM": {"2020": 832, "2021": 1214, "2022": 1223, "2023": 1398, "2024": 1541, "2025": 1913}, "BIDAN": {"2020": 14067, "2021": 16953, "2022": 17334, "2023": 16774, "2024": 17814, "2025": 17307}, "DOKTER": {"2020": 2295, "2021": 2903, "2022": 2938, "2023": 2922, "2024": 3203, "2025": 3534}, "DOKTER GIGI": {"2020": 879, "2021": 982, "2022": 946, "2023": 985, "2024": 1078, "2025": 1189}, "FARMASI": {"2020": 2340, "2021": 1844, "2022": 2133, "2023": 2077, "2024": 2313, "2025": 2274}, "GIZI": {"2020": 988, "2021": 1132, "2022": 1272, "2023": 1183, "2024": 1241, "2025": 1204}, "KESLING": {"2020": 1044, "2021": 1076, "2022": 1166, "2023": 1102, "2024": 1148, "2025": 1114}, "KESMAS": {"2020": 1214, "2021": 1612, "2022": 1782, "2023": 1788, "2024": 2028, "2025": 2047}, "PERAWAT": {"2020": 9059, "2021": 12066, "2022": 11605, "2023": 11032, "2024": 11683, "2025": 11411}}, "pkm_2025": [{"kab": "KABUPATEN BANDUNG", "total": 1787, "dokter": 216}, {"kab": "KABUPATEN BANDUNG BARAT", "total": 1157, "dokter": 115}, {"kab": "KABUPATEN BEKASI", "total": 1617, "dokter": 150}, {"kab": "KABUPATEN BOGOR", "total": 2743, "dokter": 277}, {"kab": "KABUPATEN CIAMIS", "total": 1561, "dokter": 116}, {"kab": "KABUPATEN CIANJUR", "total": 2154, "dokter": 108}, {"kab": "KABUPATEN CIREBON", "total": 2925, "dokter": 201}, {"kab": "KABUPATEN GARUT", "total": 3190, "dokter": 156}, {"kab": "KABUPATEN INDRAMAYU", "total": 1925, "dokter": 118}, {"kab": "KABUPATEN KARAWANG", "total": 1852, "dokter": 169}, {"kab": "KABUPATEN KUNINGAN", "total": 1494, "dokter": 88}, {"kab": "KABUPATEN MAJALENGKA", "total": 1612, "dokter": 89}, {"kab": "KABUPATEN PANGANDARAN", "total": 1078, "dokter": 48}, {"kab": "KABUPATEN PURWAKARTA", "total": 971, "dokter": 87}, {"kab": "KABUPATEN SUBANG", "total": 1817, "dokter": 116}, {"kab": "KABUPATEN SUKABUMI", "total": 2412, "dokter": 182}, {"kab": "KABUPATEN SUMEDANG", "total": 1653, "dokter": 122}, {"kab": "KABUPATEN TASIKMALAYA", "total": 2347, "dokter": 42}, {"kab": "KOTA BANDUNG", "total": 1666, "dokter": 229}, {"kab": "KOTA BANJAR", "total": 366, "dokter": 25}, {"kab": "KOTA BEKASI", "total": 1315, "dokter": 188}, {"kab": "KOTA BOGOR", "total": 811, "dokter": 120}, {"kab": "KOTA CIMAHI", "total": 379, "dokter": 75}, {"kab": "KOTA CIREBON", "total": 648, "dokter": 92}, {"kab": "KOTA DEPOK", "total": 1153, "dokter": 239}, {"kab": "KOTA SUKABUMI", "total": 345, "dokter": 67}, {"kab": "KOTA TASIKMALAYA", "total": 1015, "dokter": 99}], "nakesmas_trend": {"2016": 1200, "2017": 1296, "2018": 1542, "2019": 2099, "2020": 2083, "2021": 2217, "2022": 2937, "2023": 3018, "2024": 3636, "2025": 3912}, "faskes_kab": {"Subang (2024)": [{"jenis": "Rumah Sakit", "jumlah": 10}, {"jenis": "Rumah Sakit Khusus", "jumlah": 1}, {"jenis": "Klinik Pratama", "jumlah": 122}, {"jenis": "Rumah Bersalin", "jumlah": 0}, {"jenis": "Puskesmas", "jumlah": 40}, {"jenis": "Puskesmas Pembantu", "jumlah": 52}, {"jenis": "Posyandu", "jumlah": 1928}, {"jenis": "Klinik Utama", "jumlah": 7}, {"jenis": "Polindes", "jumlah": 111}], "Sukabumi (2024)": [{"jenis": "Rumah Sakit Umum", "jumlah": 9}, {"jenis": "Rumah Sakit Khusus", "jumlah": 0}, {"jenis": "Puskesmas Rawat Inap", "jumlah": 10}, {"jenis": "Puskesmas Non Rawat Inap", "jumlah": 48}, {"jenis": "Puskesmas Keliling", "jumlah": 54}, {"jenis": "Puskesmas Pembantu", "jumlah": 170}, {"jenis": "Apotek", "jumlah": 206}, {"jenis": "Toko Obat", "jumlah": 18}, {"jenis": "Klinik Pratama", "jumlah": 100}, {"jenis": "Klinik Utama", "jumlah": 9}, {"jenis": "Unit Transfusi Darah", "jumlah": 2}, {"jenis": "Laboratorium Kesehatan", "jumlah": 3}]}, "faskes_kec": {"Bandung Wetan": {"total": 135, "years": [2019, 2022, 2023, 2024, 2025], "kelurahan": {"CITARUM": 75, "TAMAN SARI": 43, "CIHAPIT": 17}}, "Cibeunying Kidul": {"total": 290, "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025], "kelurahan": {"CIKUTRA": 128, "PASIRLAYUNG": 75, "PADASUKA": 64, "CICADAS": 20, "SUKAMAJU": 3}}, "Cicendo": {"total": 203, "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025], "kelurahan": {"PASIRKALIKI": 47, "SUKARAJA": 41, "PAMOYANAN": 33, "PAJAJARAN": 31, "HUSEIN SASTRANEGARA": 28, "ARJUNA": 23}}}};
 
 (function () {
@@ -97,9 +96,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     var common = { trigger: container, start: 'top 84%', once: true };
     var dots = $$('.scatter-dot', container);
     var labels = $$('.scatter-label', container);
-    /* Toggle yang diklik saat grafik sudah terlihat langsung dianimasikan
-       (tanpa menunggu ScrollTrigger); fromTo eksplisit: nilai akhir opacity/scale
-       tidak dibaca dari style, dan clearProps mengembalikan kontrol opacity ke CSS. */
     var runNow = immediate || inViewNow(container);
     var trigger = runNow ? null : common;
     if (dots.length) {
@@ -123,9 +119,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     }
   }
 
-  /* ------------------------------------------------------------------------
-     GRAFIK 1 — LAYANAN DESA (batang horizontal)
-     ------------------------------------------------------------------------ */
   var desaType = 'dokter';
   var desaYear = '2026';
   var DESA_LABELS = { dokter: 'layanan dokter', bidan: 'layanan bidan', nakes_lain: 'nakes lainnya' };
@@ -144,7 +137,7 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     if (narrative) {
       narrative.innerHTML = 'Pada tahun <strong>' + desaYear + '</strong>, dari <strong>' + totalDesa.toLocaleString('id-ID') +
         '</strong> desa yang tercatat di 19 kabupaten, terdapat <strong>' + totalTidak.toLocaleString('id-ID') + ' desa (' + avgPct +
-        '%)</strong> tanpa ' + label + '. Batang oranye menandai wilayah dengan kesenjangan di atas 30%.';
+        '%)</strong> tanpa ' + label + '. Bar oranye menandai wilayah dengan kesenjangan di atas 30%.';
     }
     var figure = $('#desa-figure');
     if (figure) figure.textContent = totalTidak.toLocaleString('id-ID');
@@ -155,22 +148,22 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
 
     var W = Math.max(280, Math.round(container.clientWidth || 720));
     var narrow = W < 560;
-    var rowH = narrow ? 36 : 27;
-    var padL = narrow ? 102 : Math.min(178, Math.max(150, W * 0.22));
-    var padR = narrow ? 98 : Math.min(170, Math.max(132, W * 0.2));
-    var padT = 24;
-    var padB = 30;
+    var rowH = narrow ? 38 : 30;
+    var padL = narrow ? 114 : Math.min(198, Math.max(166, W * 0.24));
+    var padR = narrow ? 108 : Math.min(188, Math.max(146, W * 0.22));
+    var padT = 26;
+    var padB = 32;
     var H = padT + rows.length * rowH + padB;
     var maxVal = Math.max(45, Math.max.apply(null, rows.map(function (r) { return r.pct_tidak; }))) * 1.05;
     var plotW = W - padL - padR;
-    var barH = narrow ? 15 : 17;
-    var nameSize = narrow ? 10.6 : 12;
-    var labelSize = narrow ? 10.2 : 11.4;
+    var barH = narrow ? 16 : 18;
+    var nameSize = narrow ? 12 : 13.5;
+    var labelSize = narrow ? 11.5 : 13;
 
     var avgX = padL + (avgNum / maxVal) * plotW;
     var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" role="presentation" aria-hidden="true" focusable="false" style="max-width:' + W + 'px;font-family:var(--font-sans);">';
     svg += '<line x1="' + avgX.toFixed(1) + '" y1="' + (padT - 8) + '" x2="' + avgX.toFixed(1) + '" y2="' + (H - padB + 8) + '" stroke="' + C.muted + '" stroke-width="1.1" stroke-dasharray="4 3"/>';
-    svg += '<text x="' + (avgX + 5).toFixed(1) + '" y="' + (H - 9) + '" font-size="' + (narrow ? 9.8 : 10.8) + '" font-weight="600" fill="' + C.muted + '">Rata-rata: ' + avgPct + '%</text>';
+    svg += '<text x="' + (avgX + 5).toFixed(1) + '" y="' + (H - 9) + '" font-size="' + (narrow ? 11 : 12.2) + '" font-weight="600" fill="' + C.muted + '">Rata-rata: ' + avgPct + '%</text>';
 
     rows.forEach(function (r, i) {
       var y = padT + i * rowH;
@@ -187,7 +180,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
       svg += '<rect x="0" y="' + y + '" width="' + W + '" height="' + rowH + '" fill="transparent"/>';
       svg += '<text x="' + (padL - 10) + '" y="' + (cy + 4).toFixed(1) + '" text-anchor="end" font-size="' + nameSize + '" font-weight="' + (urgent ? '700' : '500') + '" fill="' + (urgent ? C.ink : C.ink2) + '">' + escHtml(shortName) + '</text>';
       svg += '<rect class="bar" x="' + padL + '" y="' + (cy - barH / 2).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + barH + '" fill="' + fill + '"/>';
-      /* Halo warna kertas: garis acuan 30% tidak memotong angka label. */
       svg += '<text x="' + (padL + bw + 6).toFixed(1) + '" y="' + (cy + 4).toFixed(1) + '" font-size="' + labelSize + '" font-family="var(--font-mono)" font-weight="' + (urgent ? '600' : '400') + '" fill="' + txtColor + '" paint-order="stroke" stroke="' + C.paperLight + '" stroke-width="5" stroke-linejoin="round">' + pctTxt + '</text>';
       svg += '</g>';
     });
@@ -304,9 +296,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     animateTrend(container, immediate);
   }
 
-  /* ------------------------------------------------------------------------
-     GRAFIK 3 — SCATTER PARADOKS
-     ------------------------------------------------------------------------ */
   function renderScatter(immediate) {
     var container = $('#chart-scatter');
     if (!container) return;
@@ -365,8 +354,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
         var lx = xPos(p.total_nakes), ly = yPos(p.pct_tidak), anchor = 'start', dx = 8, dy = -8;
         if (p.kab === 'KABUPATEN GARUT') { anchor = 'end'; dx = -8; dy = 18; }
         if (p.kab === 'KABUPATEN BOGOR') { anchor = 'end'; dx = -7; dy = -8; }
-        /* Layar sempit: label dipindah ke kiri/luar zona agar tidak menabrak
-           kotak "ZONA PARADOKS" dan tepi kanan grafik. */
         if (narrow) {
           if (p.kab === 'KABUPATEN KUNINGAN') { anchor = 'end'; dx = -8; dy = 10; }
           else if (p.kab === 'KABUPATEN TASIKMALAYA') { anchor = 'end'; dx = -9; dy = 3; }
@@ -381,9 +368,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     animateScatter(container, immediate);
   }
 
-  /* ------------------------------------------------------------------------
-     TABEL PERINGKAT DOKTER PUSKESMAS 2025
-     ------------------------------------------------------------------------ */
   function renderPkmTable(query) {
     var tbody = $('#pkm-rank-tbody');
     if (!tbody) return;
@@ -406,9 +390,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     if (count) count.textContent = q ? rows.length + ' dari ' + all.length + ' wilayah' : all.length + ' wilayah';
   }
 
-  /* ------------------------------------------------------------------------
-     GRAFIK 4 — FASKES MIKRO (Subang/Sukabumi vs 3 Kecamatan Bandung)
-     ------------------------------------------------------------------------ */
   var faskesMode = 'kab';
 
   function renderFaskesChart(immediate) {
@@ -490,9 +471,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
   }
 
 
-  /* ------------------------------------------------------------------------
-     KATALOG DATASET (10 dataset)
-     ------------------------------------------------------------------------ */
   var DATASETS_META = [
     { name: 'Layanan Dokter di Desa Jabar', cat: 'desa', scope: '19 Kabupaten', years: '2025–2026', rows: '76', note: 'Label ADA/TIDAK ADA (2025) disamakan dengan TERSEDIA/TIDAK TERSEDIA (2026).' },
     { name: 'Layanan Bidan di Desa Jabar', cat: 'desa', scope: '19 Kabupaten', years: '2025–2026', rows: '76', note: 'Cakupan nyaris penuh (5.300 dari 5.311 desa tersedia pada 2026).' },
@@ -522,9 +500,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     }).join('');
   }
 
-  /* ------------------------------------------------------------------------
-     METODE CRISP-DM (6 tahap, konten asli dipertahankan)
-     ------------------------------------------------------------------------ */
   var CRISP_STAGES = [
     {
       num: '01',
@@ -600,7 +575,7 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
       num: '06',
       title: 'Deployment & Data Storytelling',
       badge: 'Fokus Tugas 3 (Pertemuan 9)',
-      desc: 'Menerjemahkan temuan teknis dari Jupyter Notebook ke dalam laporan kreatif & website portofolio interaktif yang berjalan 100% offline dengan prinsip Data-Ink Ratio dan 4 Pilar Narasi.',
+      desc: 'Menerjemahkan temuan teknis dari Jupyter Notebook ke dalam laporan kreatif & website interaktif yang berjalan 100% offline dengan prinsip Data-Ink Ratio dan 4 Pilar Narasi.',
       revisions: [
         'Penambahan fase Storytelling sesuai materi Pertemuan 9.',
         'Pengembangan web portofolio offline (index.html) tanpa ketergantungan internet/CDN.'
@@ -699,9 +674,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     });
   }
 
-  /* ------------------------------------------------------------------------
-     TOOLTIP GRAFIK
-     ------------------------------------------------------------------------ */
   var tipEl = null;
   var tipTarget = null;
   var tipWrap = null;
@@ -780,16 +752,13 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     });
     window.addEventListener('scroll', function () {
       if (!tipTarget) return;
-      // Tooltip yang dipicu fokus keyboard tetap menempel pada titiknya saat halaman bergulir.
       if (tipMode === 'focus') positionTip(tipTarget);
       else hideTip();
     }, { passive: true });
     window.addEventListener('resize', function () { if (tipTarget) hideTip(); });
   }
 
-  /* ------------------------------------------------------------------------
-     TIMELINE / NAVIGASI BABAK
-     ------------------------------------------------------------------------ */
+
   function initTimeline() {
     var timelineEl = $('#timeline');
     if (!timelineEl) return;
@@ -901,9 +870,7 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     if (mobileMq.matches && active >= 0) centerItem(items[active]);
   }
 
-  /* ------------------------------------------------------------------------
-     ANIMASI & MOTION (hanya bila GSAP tersedia & bukan reduced-motion)
-     ------------------------------------------------------------------------ */
+
   function inViewNow(el) {
     var r = el.getBoundingClientRect();
     return r.top < (window.innerHeight || 800) * 0.9;
@@ -912,7 +879,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
   function initMotion() {
     if (!canAnimate) return;
 
-    /* 1. Hero entrance */
     var heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
     if ($('.hero__topline')) {
       heroTl.from('.hero__topline > span', { y: 14, opacity: 0, duration: 0.7, stagger: 0.08 }, 0.05);
@@ -933,7 +899,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
       heroTl.from('.kpi__item', { y: 26, opacity: 0, duration: 0.8, stagger: 0.08 }, 0.86);
     }
 
-    /* 2. Counters */
     $$('[data-count]').forEach(function (el) {
       var target = parseFloat(el.getAttribute('data-count'));
       if (isNaN(target)) return;
@@ -962,7 +927,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
       gsap.to(obj, vars);
     });
 
-    /* 3. Blok [data-reveal] */
     $$('[data-reveal]').forEach(function (el) {
       if (inViewNow(el)) {
         gsap.from(el, { y: 20, opacity: 0, duration: 0.8, ease: 'power3.out', delay: 0.08 });
@@ -974,7 +938,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
       }
     });
 
-    /* 4. Judul bab: baris naik dari balik mask */
     $$('.chapter-title').forEach(function (title) {
       var lines = $$('.line-inner', title);
       if (!lines.length) return;
@@ -987,7 +950,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
       gsap.from(lines, vars);
     });
 
-    /* 5. Stagger kartu anggota */
     $$('[data-stagger]').forEach(function (group) {
       var kids = $$('.member', group);
       if (!kids.length) return;
@@ -1000,7 +962,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
       gsap.from(kids, vars);
     });
 
-    /* 6. Parallax nama raksasa di hero */
     if ($('.hero__ghost')) {
       gsap.to('.hero__ghost', {
         yPercent: 18,
@@ -1010,9 +971,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     }
   }
 
-  /* ------------------------------------------------------------------------
-     BINDING KONTROL INTERAKTIF
-     ------------------------------------------------------------------------ */
   function bindToggle(attr, onChange) {
     $$('[' + attr + ']').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -1073,9 +1031,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     }
   }
 
-  /* ------------------------------------------------------------------------
-     RESIZE: render ulang grafik bila lebar kolom berubah cukup jauh
-     ------------------------------------------------------------------------ */
   var chartWidths = { desa: 0, trend: 0, scatter: 0, faskes: 0 };
   var CHART_DEFS = [
     { key: 'desa', sel: '#chart-desa', render: renderDesaChart },
@@ -1113,9 +1068,6 @@ const DATA = {"desa": {"dokter": {"2025": [{"kab": "KABUPATEN KUNINGAN", "tersed
     });
   }
 
-  /* ------------------------------------------------------------------------
-     INISIALISASI
-     ------------------------------------------------------------------------ */
   function initApp() {
     initTooltip();
     bindControls();
